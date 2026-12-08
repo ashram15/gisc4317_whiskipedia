@@ -12,7 +12,7 @@ STEMMER = PorterStemmer()
 
 
 def fetch_recipe_from_url(url: str) -> dict:
-    """Download webpage HTML and check ALL JSON-LD blocks (including @graph) for Recipe schema."""
+    """Find recipe details in a webpage's JSON-LD data."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     html = urllib.request.urlopen(req).read().decode("utf-8", errors="ignore")
 
@@ -28,7 +28,6 @@ def fetch_recipe_from_url(url: str) -> dict:
         except json.JSONDecodeError:
             continue
 
-        # Flatten single dicts, lists, and @graph arrays into one list to inspect
         items = data if isinstance(data, list) else [data]
         candidates = []
         for item in items:
@@ -49,10 +48,10 @@ def fetch_recipe_from_url(url: str) -> dict:
                     "raw_instructions": _format_instructions(item.get("recipeInstructions", "")),
                 }
 
-    return ai_fallback_parse(html)
+    return 0
 
 def _format_instructions(raw_inst) -> str:
-    """Handle JSON-LD instructions whether they are a string or a list of HowToStep dicts."""
+    """Convert recipe instructions to text."""
     if isinstance(raw_inst, str):
         return raw_inst
     if isinstance(raw_inst, list):
@@ -65,18 +64,8 @@ def _format_instructions(raw_inst) -> str:
         return "\n".join(steps)
     return str(raw_inst)
 
-def ai_fallback_parse(raw_text: str) -> dict:
-    plain_text = clean_raw_text(raw_text)
-    return {
-        "title": "Unparsed Recipe (Needs Review)",
-        "servings": 1.0,
-        "raw_ingredients": [],
-        "raw_instructions": plain_text[:500],
-    }
-
-
 def clean_raw_text(text: str) -> str:
-    """Strip <script>, <style>, HTML headers, and remaining tags using re.sub()."""
+    """Remove HTML tags and extra spaces."""
     text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", text, flags=re.DOTALL | re.IGNORECASE)
     text = re.sub(r"<[hH][1-4][^>]*>.*?</[hH][1-4]>", " ", text, flags=re.DOTALL)
     text = re.sub(r"<[^>]+>", " ", text)
@@ -85,16 +74,13 @@ def clean_raw_text(text: str) -> str:
 
 
 def _extract_servings(yield_text: str) -> float:
-    """Use re.search() to pull the first number from a serving string like '4 servings'."""
+    """Get the first number from serving text."""
     m = re.search(r"(\d+(?:\.\d+)?)", yield_text)
     return float(m.group(1)) if m else 1.0
 
 
 def parse_ingredient(line: str) -> tuple:
-    """
-    Use re.match() with capturing groups to split an ingredient line
-    into (name, quantity, unit). Example: '2.5 cups flour' -> ('flour', 2.5, 'cups')
-    """
+    """Read an ingredient line as (name, quantity, unit)."""
     line = clean_raw_text(line)
     m = re.match(r"^(\d+(?:\.\d+)?)\s*([a-zA-Z]+)?\s+(.*)$", line)
     if m:
@@ -105,23 +91,20 @@ def parse_ingredient(line: str) -> tuple:
     return (line, 1.0, "")
 
 
-# --- STAGE 3: NLP PRE-PROCESSING (NLTK) ---
-def preprocess_nlp(text: str) -> str:
-    """Remove punctuation and stop words, then stem terms for search/DTM."""
-    text = re.sub(r"[^\w\s]", "", text.lower())  # Remove punctuation
+def normalize_search_text(text: str) -> str:
+    """Prepare text for recipe search."""
+    text = re.sub(r"[^\w\s]", "", text.lower())
     tokens = text.split()
     cleaned = [STEMMER.stem(w) for w in tokens if w not in STOP_WORDS]
     return " ".join(cleaned)
 
 
-# --- PIPELINE ENTRYPOINT (STAGES 1-3) ---
 def run_ingestion(source: str, is_url: bool = True) -> dict:
-    """Run acquisition, regex cleaning, and NLP preprocessing; return draft for GUI."""
+    """Create a recipe draft from a URL or entered text."""
     if is_url:
         raw = fetch_recipe_from_url(source)
         source_url = source
     else:
-        # Manual entry: treat raw text as instructions for user to verify/edit
         raw = {
             "title": "Manual Recipe",
             "servings": 1.0,
@@ -139,10 +122,10 @@ def run_ingestion(source: str, is_url: bool = True) -> dict:
         "source_url": source_url,
         "servings": raw["servings"],
         "raw_text": raw_combined,
-        "cleaned_text": preprocess_nlp(raw_combined),
+        "cleaned_text": normalize_search_text(raw_combined),
         "instructions": instructions,
         "ingredients": ingredients,
-        "nutrition": None,  # Can be filled in during Stage 4 GUI verification
+        "nutrition": None,
     }
 
 
@@ -159,20 +142,18 @@ if __name__ == "__main__":
 
     parsed_ingredients = [parse_ingredient(i) for i in draft["raw_ingredients"]]
     cleaned_instructions = clean_raw_text(draft["raw_instructions"])
-    nlp_text = preprocess_nlp(f"{draft['title']} {cleaned_instructions}")
+    search_text = normalize_search_text(f"{draft['title']} {cleaned_instructions}")
 
-    # Stage 4: In your GUI, populate text boxes with these values so the user can edit them.
     print("Parsed for user verification:", parsed_ingredients)
-    print("NLP cleaned text:", nlp_text)
+    print("Search text:", search_text)
 
-    # Stage 5: Save verified data to sqlite3
     folder_id = create_folder("Quick Meals")
     rid = save_recipe(
         title=draft["title"],
         source_url=draft["source_url"],
         servings=draft["servings"],
         raw_text=draft["raw_instructions"],
-        cleaned_text=nlp_text,
+        cleaned_text=search_text,
         instructions=cleaned_instructions,
         ingredients=parsed_ingredients,
         folder_id=folder_id,
