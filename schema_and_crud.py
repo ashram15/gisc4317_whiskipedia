@@ -2,6 +2,20 @@ import sqlite3
 import asyncio
 
 
+async def get_recipe(recipe_id):
+    conn = sqlite3.connect("recipes.db")
+    cursor = conn.cursor()
+
+    cursor.execute("SELECT * FROM recipes WHERE id = ?", (recipe_id,))
+    recipe = cursor.fetchone()
+
+    conn.close()
+    return recipe
+
+
+# end get_recipe
+
+
 async def list_recipes():
     conn = sqlite3.connect("recipes.db")
     cursor = conn.cursor()
