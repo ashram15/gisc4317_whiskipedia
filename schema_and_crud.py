@@ -31,7 +31,15 @@ async def list_recipes():
 
 
 async def update_recipe(
-    recipe_id, name, description, prep_time, cook_time, instructions, ingredients
+    recipe_id,
+    name,
+    description,
+    prep_time,
+    cook_time,
+    instructions,
+    ingredients,
+    url,
+    nutrition_info,
 ):
     conn = sqlite3.connect("recipes.db")
     cursor = conn.cursor()
@@ -39,10 +47,20 @@ async def update_recipe(
     cursor.execute(
         """
         UPDATE recipes
-        SET name = ?, description = ?, prep_time = ?, cook_time = ?, instructions = json_valid(?), ingredients = json_valid(?)
+        SET name = ?, description = ?, prep_time = ?, cook_time = ?, instructions = json_valid(?), ingredients = json_valid(?), url = ?, json_valid(nutrition_info) = ?
         WHERE id = ?
     """,
-        (name, description, prep_time, cook_time, instructions, ingredients, recipe_id),
+        (
+            name,
+            description,
+            prep_time,
+            cook_time,
+            instructions,
+            ingredients,
+            url,
+            nutrition_info,
+            recipe_id,
+        ),
     )
 
     conn.commit()
@@ -53,7 +71,14 @@ async def update_recipe(
 
 
 async def insert_recipe(
-    name, description, prep_time, cook_time, instructions, ingredients
+    name,
+    description,
+    prep_time,
+    cook_time,
+    instructions,
+    ingredients,
+    url,
+    nutrition_info,
 ):
 
     conn = sqlite3.connect("recipes.db")
@@ -61,10 +86,19 @@ async def insert_recipe(
 
     cursor.execute(
         """
-        INSERT INTO recipes (name, description, prep_time, cook_time, instructions, ingredients)
-        VALUES (?, ?, ?, ?, json_valid(?), json_valid(?))
+        INSERT INTO recipes (name, description, prep_time, cook_time, instructions, ingredients, url, nutrition_info)
+        VALUES (?, ?, ?, ?, json_valid(?), json_valid(?), ?, json_valid(?))
     """,
-        (name, description, prep_time, cook_time, instructions, ingredients),
+        (
+            name,
+            description,
+            prep_time,
+            cook_time,
+            instructions,
+            ingredients,
+            url,
+            nutrition_info,
+        ),
     )
 
     conn.commit()
@@ -88,7 +122,9 @@ async def create_recipe_table():
             prep_time FLOAT,
             cook_time FLOAT,
             instructions TEXT,
-            ingredients TEXT
+            ingredients TEXT,
+            url TEXT,
+            nutrition_info TEXT
         )
     """)
 
