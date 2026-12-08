@@ -1,0 +1,7 @@
+#python venv
+.venv/*
+.venv
+
+#vscode stuff
+.vscode/*
+.vscode
