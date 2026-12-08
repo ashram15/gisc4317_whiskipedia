@@ -1,0 +1,3216 @@
+{
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0 (openstreetmap.org/copyright)",
+ "fetched": "2026-12-08",
+ "bbox": [
+  -97.05,
+  32.6,
+  -96.55,
+  33.05
+ ],
+ "stores": [
+  {
+   "osm_id": "node/8365050662",
+   "name": "99 Ranch Market",
+   "brand": "99 Ranch Market",
+   "kind": "supermarket",
+   "lat": 32.980803,
+   "lng": -96.908934,
+   "address": "2532 Old Denton Road, Carrollton, 75006"
+  },
+  {
+   "osm_id": "node/7936365495",
+   "name": "Adeba Foods To GO",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.871032,
+   "lng": -96.762382,
+   "address": "6882 Shady Brook Lane"
+  },
+  {
+   "osm_id": "node/13522665888",
+   "name": "ALBA Import Foods",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.787447,
+   "lng": -96.596592,
+   "address": "1830 Range Drive, Mesquite, 75149"
+  },
+  {
+   "osm_id": "node/11656087868",
+   "name": "Albertsons",
+   "brand": "Albertsons",
+   "kind": "supermarket",
+   "lat": 32.932279,
+   "lng": -96.683785,
+   "address": "2165 East Buckingham Drive, Richardson, 75081"
+  },
+  {
+   "osm_id": "node/3487775198",
+   "name": "Albertsons",
+   "brand": "Albertsons",
+   "kind": "supermarket",
+   "lat": 32.833905,
+   "lng": -96.699909,
+   "address": "320 Casa Linda Plaza, Dallas, 75218"
+  },
+  {
+   "osm_id": "way/1120202520",
+   "name": "Albertsons",
+   "brand": "Albertsons",
+   "kind": "supermarket",
+   "lat": 32.799943,
+   "lng": -96.974807,
+   "address": "2200 West Shady Grove Road, Irving, 75060"
+  },
+  {
+   "osm_id": "way/267160998",
+   "name": "Albertsons",
+   "brand": "Albertsons",
+   "kind": "supermarket",
+   "lat": 32.846103,
+   "lng": -96.593909,
+   "address": "5710 Broadway Boulevard, Garland, 75043"
+  },
+  {
+   "osm_id": "way/364406982",
+   "name": "Albertsons",
+   "brand": "Albertsons",
+   "kind": "supermarket",
+   "lat": 32.743891,
+   "lng": -97.018192,
+   "address": "215 North Carrier Parkway, Grand Prairie, 75051"
+  },
+  {
+   "osm_id": "way/424223450",
+   "name": "Albertsons",
+   "brand": "Albertsons",
+   "kind": "supermarket",
+   "lat": 32.974645,
+   "lng": -96.888533,
+   "address": "2150 North Josey Lane, Carrollton, 75006"
+  },
+  {
+   "osm_id": "way/640650739",
+   "name": "Albertsons",
+   "brand": "Albertsons",
+   "kind": "supermarket",
+   "lat": 32.803702,
+   "lng": -96.645637,
+   "address": "2828 Motley Drive, Mesquite, 75150"
+  },
+  {
+   "osm_id": "node/1798892823",
+   "name": "Aldi",
+   "brand": "Aldi",
+   "kind": "supermarket",
+   "lat": 32.995934,
+   "lng": -96.854215,
+   "address": "3632 Frankford Road, Dallas, 75287"
+  },
+  {
+   "osm_id": "node/3506086256",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.856012,
+   "lng": -96.749719,
+   "address": "5828 Abrams Road, Dallas, 75214"
+  },
+  {
+   "osm_id": "node/6833041786",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 33.0281,
+   "lng": -96.768868,
+   "address": "2220 Coit Road, Plano, 75075"
+  },
+  {
+   "osm_id": "node/8147249515",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.997656,
+   "lng": -96.908072,
+   "address": "3044 Old Denton Road, Carrollton, 75007"
+  },
+  {
+   "osm_id": "node/8645446909",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.648096,
+   "lng": -96.926569,
+   "address": "333 South Cedar Ridge Drive, Duncanville, 75116"
+  },
+  {
+   "osm_id": "node/8645503121",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.603243,
+   "lng": -96.857876,
+   "address": "102 West Pleasant Run Road, DeSoto, 75115"
+  },
+  {
+   "osm_id": "node/8645515219",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.649118,
+   "lng": -96.858775,
+   "address": "8034 Chrysalis Drive, Dallas, 75237"
+  },
+  {
+   "osm_id": "node/8645603054",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.671764,
+   "lng": -97.044983,
+   "address": "2601 Bardin Road, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "node/8645606221",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.719079,
+   "lng": -96.858104,
+   "address": "2440 West Illinois Avenue, Dallas, 75233"
+  },
+  {
+   "osm_id": "node/8649285809",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 33.029805,
+   "lng": -96.698317,
+   "address": "2400 K Avenue, Plano, 75074"
+  },
+  {
+   "osm_id": "node/8653904260",
+   "name": "Aldi",
+   "brand": "Aldi",
+   "kind": "supermarket",
+   "lat": 32.846134,
+   "lng": -96.991366,
+   "address": "2926 Belt Line Road, Irving, 75062"
+  },
+  {
+   "osm_id": "node/8653906398",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.811585,
+   "lng": -96.935535,
+   "address": "912 East Irving Boulevard, Irving, 75060"
+  },
+  {
+   "osm_id": "node/8653909315",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.908575,
+   "lng": -96.870364,
+   "address": "3128 Forest Lane, Dallas, 75234"
+  },
+  {
+   "osm_id": "node/8653941971",
+   "name": "Aldi",
+   "brand": "Aldi",
+   "kind": "supermarket",
+   "lat": 32.945773,
+   "lng": -96.696521,
+   "address": "1549 East Belt Line Road, Richardson, 75081"
+  },
+  {
+   "osm_id": "node/8653958727",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.930234,
+   "lng": -96.651066,
+   "address": "1518 West Buckingham Road, Garland, 75042"
+  },
+  {
+   "osm_id": "node/9273549500",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.906371,
+   "lng": -96.568348,
+   "address": "3500 Lakeview Parkway, Rowlett, 75088"
+  },
+  {
+   "osm_id": "way/220689275",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.932368,
+   "lng": -96.802572,
+   "address": "13548 Preston Road, Dallas, 75240"
+  },
+  {
+   "osm_id": "way/396454178",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.710016,
+   "lng": -96.999623,
+   "address": "424 East Pioneer Parkway, Grand Prairie, 75051"
+  },
+  {
+   "osm_id": "way/466537345",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.759381,
+   "lng": -96.863668,
+   "address": "2505 Fort Worth Avenue, Dallas, 75211"
+  },
+  {
+   "osm_id": "way/612785817",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 33.042779,
+   "lng": -97.035016,
+   "address": "1585 West Main Street, Lewisville, 75067"
+  },
+  {
+   "osm_id": "way/627612617",
+   "name": "Aldi",
+   "brand": "Aldi",
+   "kind": "supermarket",
+   "lat": 32.79436,
+   "lng": -96.775447,
+   "address": "4120 Gaston Avenue, Dallas, 75246"
+  },
+  {
+   "osm_id": "way/641613450",
+   "name": "Aldi",
+   "brand": "Aldi",
+   "kind": "supermarket",
+   "lat": 32.864798,
+   "lng": -96.651951,
+   "address": "1601 Nortwest Highway, Garland, 75041"
+  },
+  {
+   "osm_id": "way/673148637",
+   "name": "ALDI",
+   "brand": "ALDI",
+   "kind": "supermarket",
+   "lat": 32.76177,
+   "lng": -96.681217,
+   "address": "2926 South Buckner Boulevard, Dallas, 75227"
+  },
+  {
+   "osm_id": "way/860783647",
+   "name": "Aldi",
+   "brand": "Aldi",
+   "kind": "supermarket",
+   "lat": 32.813341,
+   "lng": -96.636672,
+   "address": "3635 Gus Thomasson Road, Mesquite, 75150"
+  },
+  {
+   "osm_id": "way/913294315",
+   "name": "Aldi",
+   "brand": "Aldi",
+   "kind": "supermarket",
+   "lat": 33.011885,
+   "lng": -96.592664,
+   "address": "3463 FM 544, Wylie, 75098"
+  },
+  {
+   "osm_id": "node/10726781494",
+   "name": "Altaqwa Market & Bakery",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.797898,
+   "lng": -96.612368,
+   "address": ""
+  },
+  {
+   "osm_id": "node/8365076946",
+   "name": "Apna Bazaar Grocery and Grill",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.96884,
+   "lng": -96.911242,
+   "address": "2000 Old Denton Road"
+  },
+  {
+   "osm_id": "node/7721761844",
+   "name": "Asvero African Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.975646,
+   "lng": -96.595568,
+   "address": ""
+  },
+  {
+   "osm_id": "node/14067152076",
+   "name": "Banaadir Supermarket",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.84803,
+   "lng": -96.990859,
+   "address": ""
+  },
+  {
+   "osm_id": "node/13302352701",
+   "name": "Carnicería La Potosina",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.778263,
+   "lng": -96.908239,
+   "address": "5302 Singleton Blvd, 75212"
+  },
+  {
+   "osm_id": "node/13506992501",
+   "name": "Carrollton Plaza Supermarket",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.998203,
+   "lng": -96.885032,
+   "address": "3040 North Josey Lane, 75007"
+  },
+  {
+   "osm_id": "way/39577694",
+   "name": "Cash Saver",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.685533,
+   "lng": -96.788127,
+   "address": "2130 East Ledbetter Drive"
+  },
+  {
+   "osm_id": "way/468820024",
+   "name": "Cash Saver",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.662888,
+   "lng": -96.843167,
+   "address": "1201 West Camp Wisdom Road, Dallas"
+  },
+  {
+   "osm_id": "node/13302096601",
+   "name": "CCCP Market",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 33.03058,
+   "lng": -96.769573,
+   "address": "660 2304 Coit Rd, 75075"
+  },
+  {
+   "osm_id": "way/130519395",
+   "name": "Central Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.894233,
+   "lng": -96.802056,
+   "address": "10720 Preston Road, Dallas, 75230"
+  },
+  {
+   "osm_id": "way/256387940",
+   "name": "Central Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.002173,
+   "lng": -96.76461,
+   "address": "320 Coit Road, Plano, 75075"
+  },
+  {
+   "osm_id": "way/468023097",
+   "name": "Central Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.865841,
+   "lng": -96.836286,
+   "address": "4349 Midway Road, Dallas, 75220"
+  },
+  {
+   "osm_id": "way/463968700",
+   "name": "Central Market - H-E-B",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.849474,
+   "lng": -96.768606,
+   "address": "5750 East Lovers Lane, Dallas, 75206"
+  },
+  {
+   "osm_id": "node/12137269892",
+   "name": "Charter Furniture Clearance Outlet",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.956,
+   "lng": -96.839814,
+   "address": "15101 Midway Rd, Addison, 75001"
+  },
+  {
+   "osm_id": "node/13869733648",
+   "name": "Cost+Plus Supermarket",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.727778,
+   "lng": -96.873075,
+   "address": "1610 Westmoreland Road"
+  },
+  {
+   "osm_id": "way/839169901",
+   "name": "Cox Farmers Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.923535,
+   "lng": -96.896248,
+   "address": "13091 Bee Street, 75234"
+  },
+  {
+   "osm_id": "node/13963507963",
+   "name": "Desi Brothers",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.948724,
+   "lng": -96.738094,
+   "address": "100 South Central Expressway, Richardson, 75080"
+  },
+  {
+   "osm_id": "node/13332353790",
+   "name": "Desi Grocery",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.870885,
+   "lng": -96.76298,
+   "address": "6875 Shady Brook Lane"
+  },
+  {
+   "osm_id": "node/13244633911",
+   "name": "Desi Mandi",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.002918,
+   "lng": -96.982042,
+   "address": ""
+  },
+  {
+   "osm_id": "way/220367122",
+   "name": "Dollar General Market",
+   "brand": "Dollar General Market",
+   "kind": "supermarket",
+   "lat": 32.939518,
+   "lng": -96.740764,
+   "address": "325 West Spring Valley Road, Richardson, 75081"
+  },
+  {
+   "osm_id": "way/663554618",
+   "name": "Don Cuco Meat Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.747107,
+   "lng": -96.631889,
+   "address": "1701 South Peachtree Road, Balch Springs, 75180"
+  },
+  {
+   "osm_id": "node/13741727999",
+   "name": "Eataly",
+   "brand": "Eataly",
+   "kind": "supermarket",
+   "lat": 32.868107,
+   "lng": -96.774746,
+   "address": ""
+  },
+  {
+   "osm_id": "node/566518227",
+   "name": "Eatzi's Gourmet",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.811594,
+   "lng": -96.806558,
+   "address": ""
+  },
+  {
+   "osm_id": "node/9957735459",
+   "name": "El Nino Fruits & Salads",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.92176,
+   "lng": -96.882698,
+   "address": ""
+  },
+  {
+   "osm_id": "node/10255769047",
+   "name": "El Rancho",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.833847,
+   "lng": -96.672407,
+   "address": "2550 Gus Thomasson Road"
+  },
+  {
+   "osm_id": "node/10258001560",
+   "name": "El Rancho",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.037221,
+   "lng": -97.004697,
+   "address": ""
+  },
+  {
+   "osm_id": "node/7228387875",
+   "name": "El Rancho",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.854942,
+   "lng": -96.993692,
+   "address": "3535 North Belt Line Road, Irving, 75062"
+  },
+  {
+   "osm_id": "way/1112732019",
+   "name": "El Rancho",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.881799,
+   "lng": -96.854939,
+   "address": ""
+  },
+  {
+   "osm_id": "way/463994097",
+   "name": "El Rancho",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.795284,
+   "lng": -96.77703,
+   "address": "4121 Gaston Avenue"
+  },
+  {
+   "osm_id": "way/673678441",
+   "name": "El Rancho",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.735499,
+   "lng": -96.89287,
+   "address": ""
+  },
+  {
+   "osm_id": "way/704635687",
+   "name": "El Rancho",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.94229,
+   "lng": -96.771101,
+   "address": ""
+  },
+  {
+   "osm_id": "node/13302472701",
+   "name": "El Rancho Supermercado",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.721657,
+   "lng": -96.835044,
+   "address": "900 655 W Illinois Ave, 75224"
+  },
+  {
+   "osm_id": "node/3202158422",
+   "name": "El Rancho Supermercado",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.708147,
+   "lng": -96.993014,
+   "address": "2506 South Belt Line Road, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "way/466986664",
+   "name": "El Rio Grande",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.896668,
+   "lng": -96.871932,
+   "address": "10815 Webb Chapel Road"
+  },
+  {
+   "osm_id": "way/673172636",
+   "name": "El Rio Grande",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.735827,
+   "lng": -96.64579,
+   "address": "10325 Lake June Road"
+  },
+  {
+   "osm_id": "node/11805733713",
+   "name": "El Rio Grande Latin Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.817709,
+   "lng": -96.831692,
+   "address": "Maple Avenue, Dallas"
+  },
+  {
+   "osm_id": "node/9920839213",
+   "name": "El Rio Grande Latin Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.748668,
+   "lng": -96.859392,
+   "address": ""
+  },
+  {
+   "osm_id": "way/466454021",
+   "name": "El Rio Grande Latin Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.807812,
+   "lng": -96.684738,
+   "address": "3035 North Buckner Boulevard, Dallas, 75228"
+  },
+  {
+   "osm_id": "way/652961062",
+   "name": "El Rio Grande Latin Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.793568,
+   "lng": -96.610356,
+   "address": "2106 North Galloway Avenue, Mesquite, 75150"
+  },
+  {
+   "osm_id": "way/317912722",
+   "name": "El Rio Grande Supermarket",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.743846,
+   "lng": -97.003883,
+   "address": "215 South Center Street, Grand Prairie, 75051"
+  },
+  {
+   "osm_id": "node/10129352881",
+   "name": "Fiesta",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.950169,
+   "lng": -96.889256,
+   "address": ""
+  },
+  {
+   "osm_id": "node/10245608678",
+   "name": "Fiesta",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.862148,
+   "lng": -96.746196,
+   "address": ""
+  },
+  {
+   "osm_id": "way/421678558",
+   "name": "Fiesta",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.710758,
+   "lng": -96.803003,
+   "address": "3030 South Lancaster Road, Dallas, 75216"
+  },
+  {
+   "osm_id": "way/465273139",
+   "name": "Fiesta",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.74429,
+   "lng": -96.833168,
+   "address": "611 West Jefferson Boulevard"
+  },
+  {
+   "osm_id": "way/465687144",
+   "name": "Fiesta",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.735507,
+   "lng": -96.650192,
+   "address": "10121 Lake June Road, Dallas"
+  },
+  {
+   "osm_id": "way/466984203",
+   "name": "Fiesta",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.864166,
+   "lng": -96.863617,
+   "address": ""
+  },
+  {
+   "osm_id": "way/661500799",
+   "name": "Fiesta",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.880674,
+   "lng": -96.629911,
+   "address": ""
+  },
+  {
+   "osm_id": "way/465658444",
+   "name": "Fiesta #57",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.761696,
+   "lng": -96.684401,
+   "address": "2951 South Buckner Boulevard"
+  },
+  {
+   "osm_id": "node/11840584104",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 32.809003,
+   "lng": -96.770928,
+   "address": "5334 Ross Avenue"
+  },
+  {
+   "osm_id": "node/13726164678",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 33.044786,
+   "lng": -97.010871,
+   "address": ""
+  },
+  {
+   "osm_id": "node/13734806011",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 33.044786,
+   "lng": -97.010871,
+   "address": ""
+  },
+  {
+   "osm_id": "node/5844878585",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 32.932395,
+   "lng": -96.702016,
+   "address": ""
+  },
+  {
+   "osm_id": "node/9921266908",
+   "name": "Fiesta Mart",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.719109,
+   "lng": -96.877139,
+   "address": ""
+  },
+  {
+   "osm_id": "way/220643304",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 32.938893,
+   "lng": -96.767099,
+   "address": ""
+  },
+  {
+   "osm_id": "way/466968243",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 32.867062,
+   "lng": -96.866062,
+   "address": "9727 Webb Chapel Road"
+  },
+  {
+   "osm_id": "way/467264787",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 32.692808,
+   "lng": -96.855548,
+   "address": "2225 W Ledbetter Dr, Dallas, 75224"
+  },
+  {
+   "osm_id": "way/468042152",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 32.851485,
+   "lng": -96.682083,
+   "address": "11445 Garland Road, Dallas, 75218"
+  },
+  {
+   "osm_id": "way/489050370",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 32.602714,
+   "lng": -96.787315,
+   "address": "1450 West Pleasant Run Road, Lancaster, 75146"
+  },
+  {
+   "osm_id": "way/565491164",
+   "name": "Fiesta Mart",
+   "brand": "Fiesta Mart",
+   "kind": "supermarket",
+   "lat": 32.838327,
+   "lng": -96.961157,
+   "address": "1145 West Airport Freeway, Irving, 75062"
+  },
+  {
+   "osm_id": "node/10586923244",
+   "name": "Food Land",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.734919,
+   "lng": -96.675646,
+   "address": ""
+  },
+  {
+   "osm_id": "way/466542211",
+   "name": "Food Rite",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.721071,
+   "lng": -96.815378,
+   "address": "2215 South Marsalis Avenue"
+  },
+  {
+   "osm_id": "node/8677768112",
+   "name": "Foxtrot Market",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.846551,
+   "lng": -96.787763,
+   "address": "6565 Hillcrest Avenue, Dallas"
+  },
+  {
+   "osm_id": "node/11390924370",
+   "name": "Fresh K International Farmers Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.020214,
+   "lng": -96.933481,
+   "address": ""
+  },
+  {
+   "osm_id": "node/9921283075",
+   "name": "GOOD FORTUNE Supermarket",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.952889,
+   "lng": -96.727818,
+   "address": "400 North Greenville Avenue, Dallas, 75081"
+  },
+  {
+   "osm_id": "node/10693911029",
+   "name": "Green Olive",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 33.020048,
+   "lng": -96.991462,
+   "address": ""
+  },
+  {
+   "osm_id": "node/12995108669",
+   "name": "Green Vine Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.024361,
+   "lng": -96.697828,
+   "address": "1804 K Avenue, Plano, 75074"
+  },
+  {
+   "osm_id": "node/13564824496",
+   "name": "Grocery Services North",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.755963,
+   "lng": -96.872332,
+   "address": "1050 North Westmoreland Road, Dallas, 75211-2404"
+  },
+  {
+   "osm_id": "node/6363504685",
+   "name": "H Mart",
+   "brand": "H Mart",
+   "kind": "supermarket",
+   "lat": 33.039126,
+   "lng": -96.696563,
+   "address": "3320 K Avenue, 75074"
+  },
+  {
+   "osm_id": "way/423752665",
+   "name": "H Mart",
+   "brand": "H Mart",
+   "kind": "supermarket",
+   "lat": 32.984911,
+   "lng": -96.912503,
+   "address": "2625 Old Denton Road, Carrollton, 75007"
+  },
+  {
+   "osm_id": "way/465056079",
+   "name": "H Mart",
+   "brand": "H Mart",
+   "kind": "supermarket",
+   "lat": 32.895033,
+   "lng": -96.894623,
+   "address": "2534 Royal Lane, 75229"
+  },
+  {
+   "osm_id": "way/1510423376",
+   "name": "H-E-B",
+   "brand": "H-E-B",
+   "kind": "supermarket",
+   "lat": 33.008776,
+   "lng": -96.596811,
+   "address": "740 East FM 544, Murphy, 75094"
+  },
+  {
+   "osm_id": "way/1512421406",
+   "name": "H-E-B",
+   "brand": "H-E-B",
+   "kind": "supermarket",
+   "lat": 32.921242,
+   "lng": -96.977225,
+   "address": "2351 West Lyndon B Johnson Freeway, Irving, 75063"
+  },
+  {
+   "osm_id": "node/7721761834",
+   "name": "Hirut's Injera Ethiopan Grocery",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.973923,
+   "lng": -96.598438,
+   "address": ""
+  },
+  {
+   "osm_id": "node/13656774301",
+   "name": "Home Storage Center",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.976211,
+   "lng": -96.915109,
+   "address": "1100 West Jackson Road, 75006"
+  },
+  {
+   "osm_id": "node/10834414586",
+   "name": "Hong Kong Market Place",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.921793,
+   "lng": -96.719228,
+   "address": "9780 Walnut Street, Dallas, 75243"
+  },
+  {
+   "osm_id": "node/9917585017",
+   "name": "Hong Kong Marketplace",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.710188,
+   "lng": -97.044927,
+   "address": "2615 West Pioneer Parkway, Grand Prairie, 75051"
+  },
+  {
+   "osm_id": "node/13302091702",
+   "name": "Horizon Turkish Supermarket",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 33.020259,
+   "lng": -96.750738,
+   "address": "2901 West 15th Street, Plano, 75075"
+  },
+  {
+   "osm_id": "node/5691554218",
+   "name": "India Bazaar",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.94699,
+   "lng": -96.699068,
+   "address": ""
+  },
+  {
+   "osm_id": "node/9357005422",
+   "name": "India Bazaar",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.923175,
+   "lng": -96.953772,
+   "address": "8600 North MacArthur Boulevard, Irving, 75063"
+  },
+  {
+   "osm_id": "node/13998452926",
+   "name": "India Imports",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.838621,
+   "lng": -96.979579,
+   "address": "2521 West Airport Freeway, Irving"
+  },
+  {
+   "osm_id": "node/13900123606",
+   "name": "Indiabazaar",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.006916,
+   "lng": -97.005141,
+   "address": ""
+  },
+  {
+   "osm_id": "node/11216164034",
+   "name": "Indopak Super Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.004063,
+   "lng": -96.99762,
+   "address": ""
+  },
+  {
+   "osm_id": "way/465522611",
+   "name": "Jerry's Super Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.77881,
+   "lng": -96.846919,
+   "address": "1719 Singleton Boulevard"
+  },
+  {
+   "osm_id": "way/465273272",
+   "name": "Jerry's Supermarket",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.742872,
+   "lng": -96.831646,
+   "address": ""
+  },
+  {
+   "osm_id": "way/463908595",
+   "name": "Jimmy's Food Store",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.804136,
+   "lng": -96.773662,
+   "address": "4901 Bryan Street, Dallas, 75206"
+  },
+  {
+   "osm_id": "node/13515895330",
+   "name": "Joe V's Smart Shop",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.838625,
+   "lng": -96.977606,
+   "address": "2407 West Airport Freeway, Irving, 75062"
+  },
+  {
+   "osm_id": "way/1499243774",
+   "name": "Joe V's Smart Shop",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.790948,
+   "lng": -96.685874,
+   "address": "7700 Samuell Boulevard"
+  },
+  {
+   "osm_id": "node/10876504853",
+   "name": "Kabayan Filipino Store",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 33.013189,
+   "lng": -96.994486,
+   "address": ""
+  },
+  {
+   "osm_id": "node/9509211249",
+   "name": "Kea Import Food",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.844827,
+   "lng": -96.593931,
+   "address": "580 Castleglen Drive, Garland, 75043"
+  },
+  {
+   "osm_id": "node/13302096501",
+   "name": "Kiosk Brazil",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 33.042443,
+   "lng": -96.713974,
+   "address": "300 915 W Parker Rd, 75023"
+  },
+  {
+   "osm_id": "node/11164211256",
+   "name": "Ko Mart",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.894545,
+   "lng": -96.903412,
+   "address": ""
+  },
+  {
+   "osm_id": "node/11656096575",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.607161,
+   "lng": -96.825239,
+   "address": "Desoto, 75115"
+  },
+  {
+   "osm_id": "node/11656096585",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.829476,
+   "lng": -96.974732,
+   "address": "2201 West Grauwyler Road, Irving, 75061"
+  },
+  {
+   "osm_id": "node/4641552437",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.908596,
+   "lng": -96.960643,
+   "address": "7505 North MacArthur Boulevard, Irving, 75063"
+  },
+  {
+   "osm_id": "node/9049363878",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.91483,
+   "lng": -96.649702,
+   "address": "1406 West Walnut Street, Garland, 75042"
+  },
+  {
+   "osm_id": "node/9925816401",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.725601,
+   "lng": -96.832806,
+   "address": "752 Wynnewood Village Shp Center, Dallas, 75224"
+  },
+  {
+   "osm_id": "way/193247217",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 33.01545,
+   "lng": -96.655619,
+   "address": "4017 14th Street, Plano, 75074"
+  },
+  {
+   "osm_id": "way/221378900",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.813357,
+   "lng": -96.812227,
+   "address": "4142 Cedar Springs Road, Dallas, 75219"
+  },
+  {
+   "osm_id": "way/239023341",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.813947,
+   "lng": -96.829294,
+   "address": "4901 Maple Avenue, Dallas, 75235"
+  },
+  {
+   "osm_id": "way/351235418",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.855089,
+   "lng": -96.990882,
+   "address": "Irving, 75062"
+  },
+  {
+   "osm_id": "way/366767485",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 33.009627,
+   "lng": -97.046918,
+   "address": "1101 Flower Mound Road, Flower Mound, 75028"
+  },
+  {
+   "osm_id": "way/374588833",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.660663,
+   "lng": -96.909243,
+   "address": "200 West Camp Wisdom Road, Duncanville, 75116"
+  },
+  {
+   "osm_id": "way/376177092",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.953218,
+   "lng": -96.767299,
+   "address": "160 North Coit Road, Richardson, 75080"
+  },
+  {
+   "osm_id": "way/423700730",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.998551,
+   "lng": -96.846113,
+   "address": "3939 Frankford Road, Dallas, 75287"
+  },
+  {
+   "osm_id": "way/423752524",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 33.019633,
+   "lng": -96.913293,
+   "address": "4038 Old Denton Road, Carrollton, 75007"
+  },
+  {
+   "osm_id": "way/423962887",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 33.047615,
+   "lng": -96.832014,
+   "address": "3305 Dallas Parkway, Plano, 75093"
+  },
+  {
+   "osm_id": "way/425018042",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.950532,
+   "lng": -96.852884,
+   "address": "3770 Belt Line Road, Addison, 75001"
+  },
+  {
+   "osm_id": "way/463968493",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.838461,
+   "lng": -96.770979,
+   "address": "5665 East Mockingbird Lane, Dallas, 75206"
+  },
+  {
+   "osm_id": "way/468095465",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.865597,
+   "lng": -96.701593,
+   "address": "10677 East Northwest Highway, Dallas, 75238"
+  },
+  {
+   "osm_id": "way/468118479",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.908131,
+   "lng": -96.745058,
+   "address": "9150 Forest Lane, Dallas, 75243"
+  },
+  {
+   "osm_id": "way/470318479",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.984544,
+   "lng": -96.801277,
+   "address": "17194 Preston Road, Dallas, 75248"
+  },
+  {
+   "osm_id": "way/472236894",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.806594,
+   "lng": -96.788865,
+   "address": "4241 North Haskell Avenue, Dallas, 75219"
+  },
+  {
+   "osm_id": "way/476232815",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.720315,
+   "lng": -96.620776,
+   "address": "11925 Elam Road, Balch Springs, 75180"
+  },
+  {
+   "osm_id": "way/479559817",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 33.038828,
+   "lng": -96.73519,
+   "address": "2925 Custer Road, Plano, 75075"
+  },
+  {
+   "osm_id": "way/497691830",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.968865,
+   "lng": -96.603765,
+   "address": "5190 State Highway 78, Sachse, 75048"
+  },
+  {
+   "osm_id": "way/523791597",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.837662,
+   "lng": -96.59687,
+   "address": "532 West Interstate 30, Garland, 75043"
+  },
+  {
+   "osm_id": "way/545762121",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.74461,
+   "lng": -96.553634,
+   "address": "1919 Faithon P Lucas Senior Boulevard, Mesquite, 75181"
+  },
+  {
+   "osm_id": "way/559118468",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.977295,
+   "lng": -96.663783,
+   "address": "6850 North Shiloh Road, Garland, 75044"
+  },
+  {
+   "osm_id": "way/597907004",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.936421,
+   "lng": -96.72067,
+   "address": "536 Centennial Boulevard, Richardson, 75081"
+  },
+  {
+   "osm_id": "way/626299187",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 33.008499,
+   "lng": -96.575169,
+   "address": "2608 FM 544, Wylie, 75098"
+  },
+  {
+   "osm_id": "way/646173469",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.970789,
+   "lng": -96.960984,
+   "address": "950 East Sandy Lake Road, Coppell, 75019"
+  },
+  {
+   "osm_id": "way/648277857",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.809525,
+   "lng": -96.960996,
+   "address": "515 South Macarthur Boulevard, Irving, 75060"
+  },
+  {
+   "osm_id": "way/654377152",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.708213,
+   "lng": -97.001177,
+   "address": "313 East Pioneer Parkway, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "way/661551037",
+   "name": "Kroger",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.908907,
+   "lng": -96.961044,
+   "address": ""
+  },
+  {
+   "osm_id": "way/663332800",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.771695,
+   "lng": -96.60053,
+   "address": "525 North Galloway Avenue, Mesquite, 75149"
+  },
+  {
+   "osm_id": "way/665956001",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.673427,
+   "lng": -97.042593,
+   "address": "2525 West Interstate 20, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "way/830161350",
+   "name": "Kroger",
+   "brand": "Kroger",
+   "kind": "supermarket",
+   "lat": 32.813827,
+   "lng": -96.633302,
+   "address": "3600 Gus Thomasson Road, Mesquite, 75150"
+  },
+  {
+   "osm_id": "way/288248262",
+   "name": "Kuby's Sausage House",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.84684,
+   "lng": -96.78826,
+   "address": "6601 Snider Plaza, Dallas, 75205"
+  },
+  {
+   "osm_id": "node/13153136135",
+   "name": "La Azteca Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.608306,
+   "lng": -96.822121,
+   "address": ""
+  },
+  {
+   "osm_id": "node/10754519532",
+   "name": "La Azteca Meat Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.79329,
+   "lng": -96.766556,
+   "address": ""
+  },
+  {
+   "osm_id": "node/13256499040",
+   "name": "La Azteca Meat Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.034111,
+   "lng": -96.995103,
+   "address": ""
+  },
+  {
+   "osm_id": "node/6258917914",
+   "name": "La Azteca Meat Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.908978,
+   "lng": -96.874942,
+   "address": ""
+  },
+  {
+   "osm_id": "node/6262841615",
+   "name": "La Azteca Meat Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.862981,
+   "lng": -96.858111,
+   "address": ""
+  },
+  {
+   "osm_id": "way/476232817",
+   "name": "La Carreta Meat Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.719961,
+   "lng": -96.628052,
+   "address": ""
+  },
+  {
+   "osm_id": "way/465273283",
+   "name": "La Michoaca",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.742875,
+   "lng": -96.836365,
+   "address": "800 West Jefferson Boulevard"
+  },
+  {
+   "osm_id": "node/13663210165",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.829201,
+   "lng": -96.934493,
+   "address": "Irving"
+  },
+  {
+   "osm_id": "node/3797125006",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.939124,
+   "lng": -96.762152,
+   "address": ""
+  },
+  {
+   "osm_id": "node/5791792189",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.846343,
+   "lng": -96.597523,
+   "address": "6541 Duck Creek Drive, Garland, 75043"
+  },
+  {
+   "osm_id": "node/7907166134",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.878322,
+   "lng": -96.716026,
+   "address": ""
+  },
+  {
+   "osm_id": "node/9956917961",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.953129,
+   "lng": -96.886069,
+   "address": "East Belt Line Road"
+  },
+  {
+   "osm_id": "way/220533008",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.939619,
+   "lng": -96.752414,
+   "address": "8702 Spring Valley Road, Dallas, 75240"
+  },
+  {
+   "osm_id": "way/315701233",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.709996,
+   "lng": -97.00547,
+   "address": "202 Pioneer Parkway, Grand Prairie, 75051"
+  },
+  {
+   "osm_id": "way/463900478",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.811976,
+   "lng": -96.782544,
+   "address": "2420 North Fitzhugh Avenue"
+  },
+  {
+   "osm_id": "way/466447141",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.796467,
+   "lng": -96.693268,
+   "address": "8707 East R L Thornton Freeway, Dallas, 75228"
+  },
+  {
+   "osm_id": "way/467284380",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.64651,
+   "lng": -96.887129,
+   "address": "1109 East Highway 67, Duncanville, 75116"
+  },
+  {
+   "osm_id": "way/468031999",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.834275,
+   "lng": -96.657764,
+   "address": "5200 Gus Thomasson Road"
+  },
+  {
+   "osm_id": "way/645506005",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 32.735442,
+   "lng": -96.613279,
+   "address": "24315 Lyndon B Johnson Freeway, Balch Springs, 75180"
+  },
+  {
+   "osm_id": "way/653633695",
+   "name": "La Michoacana Meat Market",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 33.019331,
+   "lng": -96.6845,
+   "address": ""
+  },
+  {
+   "osm_id": "node/11179004996",
+   "name": "La Michoacana Supermarket",
+   "brand": "La Michoacana Meat Market",
+   "kind": "supermarket",
+   "lat": 33.035983,
+   "lng": -97.012054,
+   "address": "1019 Fox Avenue, Lewisville, 75067"
+  },
+  {
+   "osm_id": "node/13414749701",
+   "name": "La Tapatia Meat Market",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.998702,
+   "lng": -96.887718,
+   "address": "North Josey Lane"
+  },
+  {
+   "osm_id": "node/13332271470",
+   "name": "Mailbox Express",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.871578,
+   "lng": -96.760765,
+   "address": "8365 Park Lane"
+  },
+  {
+   "osm_id": "way/225560811",
+   "name": "Market Street",
+   "brand": "Market Street",
+   "kind": "supermarket",
+   "lat": 33.025887,
+   "lng": -96.799443,
+   "address": "1929 Preston Road, Plano, 75093"
+  },
+  {
+   "osm_id": "way/302734988",
+   "name": "Market Street",
+   "brand": "Market Street",
+   "kind": "supermarket",
+   "lat": 32.98873,
+   "lng": -96.991628,
+   "address": "700 North Denton Tap Road, Coppell, 75019"
+  },
+  {
+   "osm_id": "node/7936365504",
+   "name": "Maru Grocers",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.871364,
+   "lng": -96.760824,
+   "address": "8353 Park Lane"
+  },
+  {
+   "osm_id": "node/6932277357",
+   "name": "Medina Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.015687,
+   "lng": -96.665389,
+   "address": ""
+  },
+  {
+   "osm_id": "way/471133397",
+   "name": "Migalitos",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.686335,
+   "lng": -96.588666,
+   "address": "1050 South Belt Line Road, Dallas, 75253"
+  },
+  {
+   "osm_id": "node/7936365488",
+   "name": "Myanmar Store Asian Groceries",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.871064,
+   "lng": -96.762942,
+   "address": "6887 Shady Brook Lane"
+  },
+  {
+   "osm_id": "node/12520457070",
+   "name": "M|C Criminal Law",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.935722,
+   "lng": -96.8148,
+   "address": "13747 Montfort Drive, Dallas, 75240"
+  },
+  {
+   "osm_id": "node/10245712684",
+   "name": "Natural Grocers",
+   "brand": "Natural Grocers",
+   "kind": "supermarket",
+   "lat": 32.908388,
+   "lng": -96.805338,
+   "address": "11661 Preston Road, Dallas, 75230"
+  },
+  {
+   "osm_id": "node/6997646700",
+   "name": "Natural Grocers",
+   "brand": "Natural Grocers",
+   "kind": "supermarket",
+   "lat": 32.977065,
+   "lng": -96.742451,
+   "address": ""
+  },
+  {
+   "osm_id": "node/7932808466",
+   "name": "Natural Grocers",
+   "brand": "Natural Grocers",
+   "kind": "supermarket",
+   "lat": 32.832476,
+   "lng": -96.702111,
+   "address": "9440 Garland Road, Dallas, 75218"
+  },
+  {
+   "osm_id": "way/530944751",
+   "name": "Natural Grocers",
+   "brand": "Natural Grocers",
+   "kind": "supermarket",
+   "lat": 32.977094,
+   "lng": -96.74286,
+   "address": "677 West Campbell Road, Richardson, 75080"
+  },
+  {
+   "osm_id": "node/12140021739",
+   "name": "Next Exit Logistics",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.773663,
+   "lng": -96.824667,
+   "address": "200 West Commerce Street, Dallas, 75208"
+  },
+  {
+   "osm_id": "node/12706030789",
+   "name": "Palms African Food Mart",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.985071,
+   "lng": -96.843812,
+   "address": ""
+  },
+  {
+   "osm_id": "node/10198663721",
+   "name": "Parkit Market Food Store",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.845403,
+   "lng": -96.769445,
+   "address": ""
+  },
+  {
+   "osm_id": "node/13998452929",
+   "name": "Patel Brothers",
+   "brand": "Patel Brothers",
+   "kind": "supermarket",
+   "lat": 32.845139,
+   "lng": -96.957567,
+   "address": "1009 West Rochelle Road, Irving"
+  },
+  {
+   "osm_id": "node/9357053621",
+   "name": "Patel Brothers",
+   "brand": "Patel Brothers",
+   "kind": "supermarket",
+   "lat": 32.91976,
+   "lng": -96.96435,
+   "address": "8150 Market Place Boulevard, Irving, 75063"
+  },
+  {
+   "osm_id": "node/14417179501",
+   "name": "Sara’s Market and Bakery",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.942116,
+   "lng": -96.739818,
+   "address": "750 South Sherman Street, 75081"
+  },
+  {
+   "osm_id": "node/10647085389",
+   "name": "Save-A-Lot",
+   "brand": "Save-A-Lot",
+   "kind": "supermarket",
+   "lat": 32.716583,
+   "lng": -96.805065,
+   "address": ""
+  },
+  {
+   "osm_id": "way/364855869",
+   "name": "Saver's Cost Plus",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.721722,
+   "lng": -96.995433,
+   "address": "1713 South Belt Line Road, Grand Prairie, 75051"
+  },
+  {
+   "osm_id": "way/648263507",
+   "name": "Savers Cost Plus",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.818763,
+   "lng": -96.947865,
+   "address": "Irving"
+  },
+  {
+   "osm_id": "node/13332271469",
+   "name": "Shine Grocery Store",
+   "brand": "",
+   "kind": "grocery",
+   "lat": 32.871471,
+   "lng": -96.76079,
+   "address": "8361 Park Lane"
+  },
+  {
+   "osm_id": "node/10245599398",
+   "name": "Southwest Farmers Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.842615,
+   "lng": -96.974727,
+   "address": ""
+  },
+  {
+   "osm_id": "node/11656096569",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmer Market",
+   "kind": "supermarket",
+   "lat": 32.808826,
+   "lng": -96.612336,
+   "address": "Mesquite, 75150"
+  },
+  {
+   "osm_id": "node/11656096571",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 32.837896,
+   "lng": -96.751459,
+   "address": "6465 East Mockingbird Lane, Dallas, 75214"
+  },
+  {
+   "osm_id": "node/11656096584",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmer Market",
+   "kind": "supermarket",
+   "lat": 32.708061,
+   "lng": -97.016238,
+   "address": "2500 South Carrier Parkway, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "node/11656096588",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmer Market",
+   "kind": "supermarket",
+   "lat": 32.991757,
+   "lng": -96.830743,
+   "address": "17795 Dallas Parkway, Dallas, 75287"
+  },
+  {
+   "osm_id": "node/12010374245",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 32.970365,
+   "lng": -96.995605,
+   "address": ""
+  },
+  {
+   "osm_id": "node/2288282288",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 33.01329,
+   "lng": -96.608293,
+   "address": "207 East FM 544, Murphy, 75094"
+  },
+  {
+   "osm_id": "node/6147832309",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 32.908765,
+   "lng": -96.573413,
+   "address": "3001 Lakeview Parkway, Rowlett, 75088"
+  },
+  {
+   "osm_id": "node/6556113806",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 32.976942,
+   "lng": -96.765065,
+   "address": "1343 West Campbell Road, Richardson, 75080"
+  },
+  {
+   "osm_id": "way/1229561914",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 32.91135,
+   "lng": -96.95635,
+   "address": ""
+  },
+  {
+   "osm_id": "way/369736305",
+   "name": "Sprouts Farmers Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.97059,
+   "lng": -96.995299,
+   "address": "110 West Sandy Lake Road, Coppell, 75019"
+  },
+  {
+   "osm_id": "way/463908427",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 32.811119,
+   "lng": -96.772719,
+   "address": "1800 North Henderson Avenue, Dallas, 75206"
+  },
+  {
+   "osm_id": "way/668780328",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 32.908336,
+   "lng": -96.853714,
+   "address": "11722 Marsh Lane, Dallas, 75229"
+  },
+  {
+   "osm_id": "way/677362730",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 33.02552,
+   "lng": -96.888637,
+   "address": "1745 East Hebron Parkway, Carrollton, 75010"
+  },
+  {
+   "osm_id": "way/695503805",
+   "name": "Sprouts Farmers Market",
+   "brand": "Sprouts Farmers Market",
+   "kind": "supermarket",
+   "lat": 32.876107,
+   "lng": -96.734197,
+   "address": "7110 Skillman Street, Dallas, 75231"
+  },
+  {
+   "osm_id": "way/465780319",
+   "name": "Sprouts Market",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.763701,
+   "lng": -96.855366,
+   "address": "2045 Fort Worth Avenue"
+  },
+  {
+   "osm_id": "way/395922658",
+   "name": "Super Mercado Cash Saver",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.662995,
+   "lng": -96.902785,
+   "address": "303 East Camp Wisdom Road, Duncanville, 75116"
+  },
+  {
+   "osm_id": "way/465726972",
+   "name": "Super Mercado Mexico",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.801169,
+   "lng": -96.756799,
+   "address": "5535 Columbia Avenue"
+  },
+  {
+   "osm_id": "node/652720132",
+   "name": "Super Mercado Monterrey",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.733475,
+   "lng": -96.873432,
+   "address": ""
+  },
+  {
+   "osm_id": "node/13993661165",
+   "name": "Supermercado el Cerrito",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.842751,
+   "lng": -96.663482,
+   "address": "10880 Ferguson Road"
+  },
+  {
+   "osm_id": "way/466725368",
+   "name": "Supermercado Monterrey",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.749228,
+   "lng": -96.913497,
+   "address": "5306 West Davis Street"
+  },
+  {
+   "osm_id": "node/9509211250",
+   "name": "Taj Mahal Asian Groceries",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.838055,
+   "lng": -96.594497,
+   "address": "6246 Broadway Boulevard, Garland, 75043"
+  },
+  {
+   "osm_id": "node/3358197946",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.60297,
+   "lng": -96.937273,
+   "address": "739 North Highway 67, Cedar Hill, 75104-2142"
+  },
+  {
+   "osm_id": "node/6909905077",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.864568,
+   "lng": -96.80678,
+   "address": "8335 Westchester Drive, Dallas, 75225-5716"
+  },
+  {
+   "osm_id": "way/131156138",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.950658,
+   "lng": -96.854365,
+   "address": "3730 Belt Line Road, Addison, 75001"
+  },
+  {
+   "osm_id": "way/221923256",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 33.036953,
+   "lng": -96.707814,
+   "address": "120 West Parker Road, Plano, 75075-2331"
+  },
+  {
+   "osm_id": "way/258040848",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.982654,
+   "lng": -96.770145,
+   "address": "16731 Coit Road, Dallas, 75248"
+  },
+  {
+   "osm_id": "way/28671652",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.803779,
+   "lng": -96.791545,
+   "address": "2417 North Haskell Avenue, Dallas, 75204"
+  },
+  {
+   "osm_id": "way/317539690",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.678333,
+   "lng": -97.010096,
+   "address": "554 West Interstate 20, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "way/389391314",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.965867,
+   "lng": -96.646779,
+   "address": "5301 North Garland Avenue, Garland, 75040-2716"
+  },
+  {
+   "osm_id": "way/422873571",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 33.030859,
+   "lng": -96.827041,
+   "address": "2200 Dallas Parkway, Plano, 75093"
+  },
+  {
+   "osm_id": "way/466473168",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.856743,
+   "lng": -96.752452,
+   "address": "6464 East Northwest Highway, Dallas, 75214-7802"
+  },
+  {
+   "osm_id": "way/466984272",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.86233,
+   "lng": -96.853851,
+   "address": "9440 Marsh Lane, Dallas, 75220"
+  },
+  {
+   "osm_id": "way/468419497",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.865763,
+   "lng": -96.745756,
+   "address": "6419 Skillman Street, Dallas, 75231"
+  },
+  {
+   "osm_id": "way/468820087",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.650087,
+   "lng": -96.862359,
+   "address": "39739 Lyndon B Johnson Freeway, Dallas, 75237-3560"
+  },
+  {
+   "osm_id": "way/499164477",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 33.008707,
+   "lng": -96.593923,
+   "address": "3440 West FM 544, Wylie, 75098-9408"
+  },
+  {
+   "osm_id": "way/532855519",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.939957,
+   "lng": -96.696703,
+   "address": "601 South Plano Road, Richardson, 75081-4512"
+  },
+  {
+   "osm_id": "way/551136479",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.813971,
+   "lng": -96.621277,
+   "address": "1629 North Town East Boulevard, Mesquite, 75150"
+  },
+  {
+   "osm_id": "way/61673224",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.928273,
+   "lng": -96.813554,
+   "address": "13131 Montfort Drive, Dallas, 75240-5112"
+  },
+  {
+   "osm_id": "way/646972167",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.839661,
+   "lng": -96.99059,
+   "address": "3333 West Airport Freeway, Irving, 75062-5921"
+  },
+  {
+   "osm_id": "way/661551039",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.913505,
+   "lng": -96.962486,
+   "address": "7845 North Macarthur Boulevard, Irving, 75063-7516"
+  },
+  {
+   "osm_id": "way/666160568",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 32.908829,
+   "lng": -96.558667,
+   "address": "4701 Lakeview Parkway, Rowlett, 75088"
+  },
+  {
+   "osm_id": "way/738366358",
+   "name": "Target",
+   "brand": "Target",
+   "kind": "supermarket",
+   "lat": 33.01248,
+   "lng": -96.971277,
+   "address": "725 Lakepointe Drive, Lewisville, 75057"
+  },
+  {
+   "osm_id": "node/11783387998",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.789095,
+   "lng": -96.78913,
+   "address": "2727 Live Oak Street, Dallas, 75204"
+  },
+  {
+   "osm_id": "node/14244481724",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.815852,
+   "lng": -96.80092,
+   "address": "3878 Oak Lawn Avenue, Dallas, 75219"
+  },
+  {
+   "osm_id": "node/2830139512",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.896133,
+   "lng": -96.804939,
+   "address": "522 Royal Lane, Dallas, 75230"
+  },
+  {
+   "osm_id": "node/5170071242",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.813119,
+   "lng": -96.730221,
+   "address": "7331 Gaston Avenue, 75214"
+  },
+  {
+   "osm_id": "node/7426046893",
+   "name": "Tom Thumb",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 32.789106,
+   "lng": -96.806802,
+   "address": "2380 North Field Street, Dallas, 75201"
+  },
+  {
+   "osm_id": "relation/20217010",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.998788,
+   "lng": -96.730626,
+   "address": "3411 Custer Parkway, Richardson, 75080"
+  },
+  {
+   "osm_id": "way/130305923",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 33.039093,
+   "lng": -96.75232,
+   "address": "3100 Independence Parkway, 75075"
+  },
+  {
+   "osm_id": "way/130308236",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 33.006902,
+   "lng": -97.016935,
+   "address": "1075 West Round Grove Road, Lewisville, 75067"
+  },
+  {
+   "osm_id": "way/130317870",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.602855,
+   "lng": -96.855655,
+   "address": "210 East Pleasant Run Road, 75115"
+  },
+  {
+   "osm_id": "way/130333430",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.746068,
+   "lng": -96.586268,
+   "address": "1501 Pioneer Road, Mesquite, 75149"
+  },
+  {
+   "osm_id": "way/130336834",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.671254,
+   "lng": -97.003355,
+   "address": "4215 South Carrier Parkway, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "way/130351128",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.95224,
+   "lng": -96.805779,
+   "address": "14999 Preston Road, Dallas, 75254"
+  },
+  {
+   "osm_id": "way/130518750",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.911082,
+   "lng": -96.802112,
+   "address": "11920 Preston Road, Dallas, 75230"
+  },
+  {
+   "osm_id": "way/130522857",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.837732,
+   "lng": -96.754457,
+   "address": "6333 East Mockingbird Lane, Dallas, 75214"
+  },
+  {
+   "osm_id": "way/130523158",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.863671,
+   "lng": -96.802163,
+   "address": "4001 Villanova Drive, Dallas, 75225"
+  },
+  {
+   "osm_id": "way/130523461",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.91081,
+   "lng": -96.853018,
+   "address": "3757 Forest Lane, Dallas, 75234"
+  },
+  {
+   "osm_id": "way/131155595",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.859908,
+   "lng": -96.957382,
+   "address": "4010 North Macarthur Blvd, Irving, 75038"
+  },
+  {
+   "osm_id": "way/131156663",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.93744,
+   "lng": -96.605539,
+   "address": "2535 Firewheel Parkway, 75040"
+  },
+  {
+   "osm_id": "way/131170072",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.960825,
+   "lng": -96.666999,
+   "address": "2645 Arapaho Road, Garland, 75044"
+  },
+  {
+   "osm_id": "way/131170328",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 33.041024,
+   "lng": -97.038177,
+   "address": "745 Cross Timbers Road, Flower Mound, 75028"
+  },
+  {
+   "osm_id": "way/131170646",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.970629,
+   "lng": -96.99185,
+   "address": "106 North Denton Tap Road, 75019"
+  },
+  {
+   "osm_id": "way/131170995",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.98013,
+   "lng": -96.766916,
+   "address": "1380 West Campbell Road, Richardson, 75080"
+  },
+  {
+   "osm_id": "way/131171041",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.961389,
+   "lng": -96.749758,
+   "address": "39 Arapaho Village Road, 75080"
+  },
+  {
+   "osm_id": "way/131172291",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 33.023507,
+   "lng": -96.883328,
+   "address": "4112 North Josey Lane, 75007"
+  },
+  {
+   "osm_id": "way/131172462",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.938547,
+   "lng": -96.853626,
+   "address": "14280 Marsh Lane, Addison, 75001"
+  },
+  {
+   "osm_id": "way/1482699348",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.812328,
+   "lng": -96.593899,
+   "address": "3400 North Belt Line Road, Sunnyvale, 75182"
+  },
+  {
+   "osm_id": "way/448749001",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.999428,
+   "lng": -96.827398,
+   "address": "4625 Frankford Road, Dallas, 75287"
+  },
+  {
+   "osm_id": "way/463968663",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.852309,
+   "lng": -96.767033,
+   "address": "5809 East Lovers Lane, Dallas, 75206"
+  },
+  {
+   "osm_id": "way/466708726",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.742612,
+   "lng": -96.858454,
+   "address": "315 South Hampton Road, 75208"
+  },
+  {
+   "osm_id": "way/468104675",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.896115,
+   "lng": -96.720422,
+   "address": "8698 Skillman Street, Dallas, 75243"
+  },
+  {
+   "osm_id": "way/468419689",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.864179,
+   "lng": -96.775018,
+   "address": "7700 West Northwest Highway, Dallas, 75225"
+  },
+  {
+   "osm_id": "way/641653098",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.862913,
+   "lng": -96.641693,
+   "address": ""
+  },
+  {
+   "osm_id": "way/667319896",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 33.006451,
+   "lng": -96.552045,
+   "address": ""
+  },
+  {
+   "osm_id": "way/668525169",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.999906,
+   "lng": -96.793715,
+   "address": "18212 Preston Road, 75252"
+  },
+  {
+   "osm_id": "way/713707866",
+   "name": "Tom Thumb",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.888952,
+   "lng": -96.7719,
+   "address": "10455 North Central Expressway, Dallas, 75231"
+  },
+  {
+   "osm_id": "way/131149644",
+   "name": "Tom Thumb 1973",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.850519,
+   "lng": -96.78727,
+   "address": "7000 Sinder Plaza, Dallas, 75205"
+  },
+  {
+   "osm_id": "way/130304708",
+   "name": "Tom Thumb 2570",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 33.042969,
+   "lng": -96.828534,
+   "address": "5968 West Parker Road, 75093"
+  },
+  {
+   "osm_id": "way/130520132",
+   "name": "Tom Thumb 2990",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.844479,
+   "lng": -96.822657,
+   "address": "7117 Inwood Road, Dallas, 75209"
+  },
+  {
+   "osm_id": "way/131171999",
+   "name": "Tom Thumb 3563",
+   "brand": "Tom Thumb",
+   "kind": "supermarket",
+   "lat": 32.648272,
+   "lng": -96.92276,
+   "address": "633 West Wheatland Road, Duncanville, 75116"
+  },
+  {
+   "osm_id": "node/10744294777",
+   "name": "Trader Joe's",
+   "brand": "Trader Joe's",
+   "kind": "supermarket",
+   "lat": 32.968515,
+   "lng": -96.992265,
+   "address": "120 South Denton Tap Road, Coppell, 75019"
+  },
+  {
+   "osm_id": "node/2343271254",
+   "name": "Trader Joe's",
+   "brand": "Trader Joe's",
+   "kind": "supermarket",
+   "lat": 33.029355,
+   "lng": -96.792821,
+   "address": "2400 Preston Road, Plano, 75093"
+  },
+  {
+   "osm_id": "node/5910778051",
+   "name": "Trader Joe's",
+   "brand": "Trader Joe's",
+   "kind": "supermarket",
+   "lat": 32.850619,
+   "lng": -96.818235,
+   "address": "5550 West Lovers Lane, Dallas, 75209"
+  },
+  {
+   "osm_id": "node/5910786110",
+   "name": "Trader Joe's",
+   "brand": "Trader Joe's",
+   "kind": "supermarket",
+   "lat": 32.821948,
+   "lng": -96.789892,
+   "address": "4525 Cole Avenue, Dallas, 75205"
+  },
+  {
+   "osm_id": "way/454784212",
+   "name": "Trader Joe's",
+   "brand": "Trader Joe's",
+   "kind": "supermarket",
+   "lat": 32.880564,
+   "lng": -96.772327,
+   "address": "7939 Walnut Hill Lane, Dallas, 75230"
+  },
+  {
+   "osm_id": "way/455018018",
+   "name": "Trader Joe's",
+   "brand": "Trader Joe's",
+   "kind": "supermarket",
+   "lat": 32.950811,
+   "lng": -96.802132,
+   "address": "14856 Preston Road, Dallas, 75254"
+  },
+  {
+   "osm_id": "way/463908386",
+   "name": "Trader Joe's",
+   "brand": "Trader Joe's",
+   "kind": "supermarket",
+   "lat": 32.814882,
+   "lng": -96.770547,
+   "address": "2001 Greenville Avenue, Dallas, 75206"
+  },
+  {
+   "osm_id": "node/14204682674",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart Neighborhood Market",
+   "kind": "supermarket",
+   "lat": 32.734762,
+   "lng": -96.561934,
+   "address": "3100 East Cartwright Road, Mesquite, 75181"
+  },
+  {
+   "osm_id": "way/1270293580",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart Neighborhood Market",
+   "kind": "supermarket",
+   "lat": 33.034321,
+   "lng": -96.59346,
+   "address": "1400 McCreary Road, Wylie, 75098"
+  },
+  {
+   "osm_id": "way/221394561",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart Neighborhood Market",
+   "kind": "supermarket",
+   "lat": 32.800659,
+   "lng": -96.794123,
+   "address": "2305 North Central Expressway, Dallas, 75204"
+  },
+  {
+   "osm_id": "way/267162583",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.864712,
+   "lng": -96.607003,
+   "address": "3959 Broadway Boulevard, Garland, 75043"
+  },
+  {
+   "osm_id": "way/305868883",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.0395,
+   "lng": -96.73135,
+   "address": "3100 Custer Road, Plano, 75075"
+  },
+  {
+   "osm_id": "way/423752488",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.017983,
+   "lng": -96.916112,
+   "address": "4025 Old Denton Road, Carrollton, 75007"
+  },
+  {
+   "osm_id": "way/597902001",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart Neighborhood Market",
+   "kind": "supermarket",
+   "lat": 32.932595,
+   "lng": -96.697273,
+   "address": "1501 Buckingham Road, Richardson, 75081"
+  },
+  {
+   "osm_id": "way/643590096",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart Neighborhood Market",
+   "kind": "supermarket",
+   "lat": 32.923526,
+   "lng": -96.880032,
+   "address": "13100 Josey Lane, Farmers Branch, 75234"
+  },
+  {
+   "osm_id": "way/645341216",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.896585,
+   "lng": -96.649536,
+   "address": "1855 South Garland Avenue, Garland, 75040"
+  },
+  {
+   "osm_id": "way/645425946",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.932004,
+   "lng": -96.631606,
+   "address": "101 West Buckingham Road, Garland, 75040"
+  },
+  {
+   "osm_id": "way/659126600",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.043691,
+   "lng": -96.792213,
+   "address": "3312 Preston Road, Plano, 75093"
+  },
+  {
+   "osm_id": "way/661174450",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart Neighborhood Market",
+   "kind": "supermarket",
+   "lat": 32.769284,
+   "lng": -96.628467,
+   "address": "1951 Military Parkway, Mesquite, 75149"
+  },
+  {
+   "osm_id": "way/665711722",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.032495,
+   "lng": -96.666502,
+   "address": "3513 East Park Boulevard, Plano, 75074"
+  },
+  {
+   "osm_id": "way/669793749",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.813134,
+   "lng": -96.609959,
+   "address": "915 North Town East Boulevard, Mesquite, 75150"
+  },
+  {
+   "osm_id": "way/673148729",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.759932,
+   "lng": -96.684491,
+   "address": "2827 South Buckner Boulevard, Dallas, 75227"
+  },
+  {
+   "osm_id": "way/680601182",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart Neighborhood Market",
+   "kind": "supermarket",
+   "lat": 32.83598,
+   "lng": -96.676405,
+   "address": "2275 Gus Thomasson Road, Dallas, 75228"
+  },
+  {
+   "osm_id": "way/710271353",
+   "name": "Walmart Neighborhood Market",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.983088,
+   "lng": -96.611923,
+   "address": "6750 Murphy Road, Sachse, 75048"
+  },
+  {
+   "osm_id": "way/131157171",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.962466,
+   "lng": -96.642508,
+   "address": "5302 North Garland Avenue, Garland, 75040"
+  },
+  {
+   "osm_id": "way/210908130",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.86287,
+   "lng": -96.754886,
+   "address": "6185 Retail Road, Dallas, 75231"
+  },
+  {
+   "osm_id": "way/221923132",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.024492,
+   "lng": -96.827911,
+   "address": "1700 Dallas Parkway, Plano, 75093"
+  },
+  {
+   "osm_id": "way/267160468",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.842354,
+   "lng": -96.59776,
+   "address": "555 West Interstate 30, Garland, 75043"
+  },
+  {
+   "osm_id": "way/29190522",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.762674,
+   "lng": -96.897235,
+   "address": "1521 North Cockrell Hill Road, Dallas, 75211"
+  },
+  {
+   "osm_id": "way/30177356",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.920656,
+   "lng": -96.96782,
+   "address": "1635 Market Place Boulevard, Irving, 75063"
+  },
+  {
+   "osm_id": "way/375758273",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.958778,
+   "lng": -96.816094,
+   "address": "15220 Montfort Road, Dallas, 75248"
+  },
+  {
+   "osm_id": "way/423658318",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.995112,
+   "lng": -96.857979,
+   "address": "18121 Marsh Lane, Dallas, 75287"
+  },
+  {
+   "osm_id": "way/423752549",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.985973,
+   "lng": -96.906018,
+   "address": "1213 East Trinity Mills Road, Carrollton, 75006"
+  },
+  {
+   "osm_id": "way/457256507",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.963411,
+   "lng": -96.770343,
+   "address": "15757 Coit Road, Dallas, 75248"
+  },
+  {
+   "osm_id": "way/465693219",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.793706,
+   "lng": -96.689402,
+   "address": "7401 Samuell Boulevard, Dallas, 75228"
+  },
+  {
+   "osm_id": "way/467536601",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.921793,
+   "lng": -96.840538,
+   "address": "4122 Lyndon B Johnson Freeway, Dallas, 75244"
+  },
+  {
+   "osm_id": "way/473412570",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.683796,
+   "lng": -96.825273,
+   "address": "200 Short Boulevard, Dallas, 75232"
+  },
+  {
+   "osm_id": "way/475706099",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.862235,
+   "lng": -96.856944,
+   "address": "9410 Webb Chapel Road, Dallas, 75220"
+  },
+  {
+   "osm_id": "way/495947118",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.991667,
+   "lng": -96.574416,
+   "address": "8015 Woodbridge Parkway, Sachse, 75048"
+  },
+  {
+   "osm_id": "way/510807747",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.707014,
+   "lng": -97.020792,
+   "address": "2650 South State Highway 161, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "way/572186480",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.004182,
+   "lng": -96.771686,
+   "address": "425 Coit Road, Plano, 75075"
+  },
+  {
+   "osm_id": "way/588823094",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.047259,
+   "lng": -97.014045,
+   "address": "801 West Main Street, Lewisville, 75067"
+  },
+  {
+   "osm_id": "way/592779198",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.000428,
+   "lng": -96.991192,
+   "address": "190 East Round Grove Road, Lewisville, 75067"
+  },
+  {
+   "osm_id": "way/61602018",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.834823,
+   "lng": -97.006462,
+   "address": "4100 West Airport Freeway, Irving, 75062"
+  },
+  {
+   "osm_id": "way/641434443",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.8631,
+   "lng": -96.652019,
+   "address": "1801 Marketplace Drive, Garland, 75041"
+  },
+  {
+   "osm_id": "way/667264938",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.673443,
+   "lng": -97.036149,
+   "address": "2225 West Interstate 20, Grand Prairie, 75052"
+  },
+  {
+   "osm_id": "way/673924865",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.788792,
+   "lng": -96.59908,
+   "address": "200 US Highway 80 East, Mesquite, 75149"
+  },
+  {
+   "osm_id": "way/692452151",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.91073,
+   "lng": -96.577877,
+   "address": "2501 Lakeview Parkway, Rowlett, 75088"
+  },
+  {
+   "osm_id": "way/698973771",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.731828,
+   "lng": -96.615378,
+   "address": "12300 Lake June Road, Balch Springs, 75180"
+  },
+  {
+   "osm_id": "way/73228271",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.910907,
+   "lng": -96.738769,
+   "address": "9382 Lyndon B Johnson Freeway, Dallas, 75243"
+  },
+  {
+   "osm_id": "way/860433243",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 32.64966,
+   "lng": -96.944375,
+   "address": "7075 West Wheatland Road, Dallas, 75249"
+  },
+  {
+   "osm_id": "way/876360431",
+   "name": "Walmart Supercenter",
+   "brand": "Walmart",
+   "kind": "supermarket",
+   "lat": 33.013866,
+   "lng": -96.615022,
+   "address": "115 FM 544, Murphy, 75094"
+  },
+  {
+   "osm_id": "node/1598184139",
+   "name": "Whole Foods Market",
+   "brand": "Whole Foods Market",
+   "kind": "supermarket",
+   "lat": 32.867894,
+   "lng": -96.767903,
+   "address": "8190 Park Lane, Dallas, 75231"
+  },
+  {
+   "osm_id": "node/2343271256",
+   "name": "Whole Foods Market",
+   "brand": "Whole Foods Market",
+   "kind": "supermarket",
+   "lat": 33.029666,
+   "lng": -96.796815,
+   "address": "2201 Preston Road, Plano, 75093"
+  },
+  {
+   "osm_id": "node/4495272305",
+   "name": "Whole Foods Market",
+   "brand": "Whole Foods Market",
+   "kind": "supermarket",
+   "lat": 32.79597,
+   "lng": -96.801598,
+   "address": "2510 McKinney Avenue, Dallas, 75201"
+  },
+  {
+   "osm_id": "way/222817007",
+   "name": "Whole Foods Market",
+   "brand": "Whole Foods Market",
+   "kind": "supermarket",
+   "lat": 32.820452,
+   "lng": -96.814419,
+   "address": "4100 Lomo Alto Drive, Highland Park, 75219"
+  },
+  {
+   "osm_id": "way/465726481",
+   "name": "Whole Foods Market",
+   "brand": "Whole Foods Market",
+   "kind": "supermarket",
+   "lat": 32.815843,
+   "lng": -96.752232,
+   "address": "2118 Abrams Road, Dallas, 75214"
+  },
+  {
+   "osm_id": "way/469493495",
+   "name": "Whole Foods Market",
+   "brand": "Whole Foods Market",
+   "kind": "supermarket",
+   "lat": 32.907364,
+   "lng": -96.803116,
+   "address": "11700 Preston Road, Dallas, 75230"
+  },
+  {
+   "osm_id": "way/473640286",
+   "name": "Whole Foods Market",
+   "brand": "Whole Foods Market",
+   "kind": "supermarket",
+   "lat": 32.901242,
+   "lng": -96.960259,
+   "address": "6741 North MacArthur Boulevard, Irving, 75039"
+  },
+  {
+   "osm_id": "way/486822475",
+   "name": "Whole Foods Market",
+   "brand": "Whole Foods Market",
+   "kind": "supermarket",
+   "lat": 32.998831,
+   "lng": -96.698742,
+   "address": "1411 East Renner Road, Richardson, 75082"
+  },
+  {
+   "osm_id": "node/13534703030",
+   "name": "Wild Fork",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.028386,
+   "lng": -96.796091,
+   "address": "2085 Preston Road"
+  },
+  {
+   "osm_id": "way/1266332259",
+   "name": "Wild Fork",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.010655,
+   "lng": -96.586298,
+   "address": "3010 FM 544, Wylie, 75098"
+  },
+  {
+   "osm_id": "node/11344886549",
+   "name": "WinCo Foods",
+   "brand": "WinCo Foods",
+   "kind": "supermarket",
+   "lat": 33.040334,
+   "lng": -97.025874,
+   "address": ""
+  },
+  {
+   "osm_id": "way/467284396",
+   "name": "WinCo Foods",
+   "brand": "WinCo Foods",
+   "kind": "supermarket",
+   "lat": 32.645498,
+   "lng": -96.888738,
+   "address": "800 South Cockrell Hill Road, Duncanville, 75137"
+  },
+  {
+   "osm_id": "way/633451490",
+   "name": "WinCo Foods",
+   "brand": "WinCo Foods",
+   "kind": "supermarket",
+   "lat": 32.986748,
+   "lng": -96.889036,
+   "address": "2620 North Josey Lane, Carrollton, 75007"
+  },
+  {
+   "osm_id": "way/645086706",
+   "name": "WinCo Foods",
+   "brand": "WinCo Foods",
+   "kind": "supermarket",
+   "lat": 32.855062,
+   "lng": -96.64388,
+   "address": "1122 West Centerville Road, Garland, 75041"
+  },
+  {
+   "osm_id": "way/221923130",
+   "name": "zTao Marketplace",
+   "brand": "",
+   "kind": "supermarket",
+   "lat": 33.029769,
+   "lng": -96.771539,
+   "address": "2049 Coit Rd, Plano, 75075"
+  }
+ ]
+}
