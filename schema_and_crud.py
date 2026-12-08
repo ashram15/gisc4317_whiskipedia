@@ -1,9 +1,25 @@
 import sqlite3
 import asyncio
 
+DB_FILENAME = "recipes.db"
 
-async def get_recipe(recipe_id):
-    conn = sqlite3.connect("recipes.db")
+
+async def get_recipe_by_url(url):
+    conn = sqlite3.connect(DB_FILENAME)
+    cursor = conn.cursor()
+
+    cursor.execute("SELECT * FROM recipes WHERE url = ?", (url,))
+    recipe = cursor.fetchone()
+
+    conn.close()
+    return recipe
+
+
+# end get_recipe_by_url
+
+
+async def get_recipe_by_id(recipe_id):
+    conn = sqlite3.connect(DB_FILENAME)
     cursor = conn.cursor()
 
     cursor.execute("SELECT * FROM recipes WHERE id = ?", (recipe_id,))
@@ -13,11 +29,23 @@ async def get_recipe(recipe_id):
     return recipe
 
 
-# end get_recipe
+# end get_recipe_by_id
+
+
+async def delete_recipe(recipe_id):
+    conn = sqlite3.connect(DB_FILENAME)
+    cursor = conn.cursor()
+
+    cursor.execute("DELETE FROM recipes WHERE id = ?", (recipe_id,))
+    conn.commit()
+    conn.close()
+
+
+# end delete_recipe
 
 
 async def list_recipes():
-    conn = sqlite3.connect("recipes.db")
+    conn = sqlite3.connect(DB_FILENAME)
     cursor = conn.cursor()
 
     cursor.execute("SELECT * FROM recipes")
@@ -41,7 +69,7 @@ async def update_recipe(
     url,
     nutrition_info,
 ):
-    conn = sqlite3.connect("recipes.db")
+    conn = sqlite3.connect(DB_FILENAME)
     cursor = conn.cursor()
 
     cursor.execute(
@@ -81,7 +109,7 @@ async def insert_recipe(
     nutrition_info,
 ):
 
-    conn = sqlite3.connect("recipes.db")
+    conn = sqlite3.connect(DB_FILENAME)
     cursor = conn.cursor()
 
     cursor.execute(
@@ -109,7 +137,7 @@ async def insert_recipe(
 
 
 async def create_recipe_table():
-    conn = sqlite3.connect("recipes.db")
+    conn = sqlite3.connect(DB_FILENAME)
     cursor = conn.cursor()
 
     print("Database connected/created successfully!")
@@ -123,7 +151,7 @@ async def create_recipe_table():
             cook_time FLOAT,
             instructions TEXT,
             ingredients TEXT,
-            url TEXT,
+            url TEXT UNIQUE,
             nutrition_info TEXT
         )
     """)
