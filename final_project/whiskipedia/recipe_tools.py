@@ -1,5 +1,6 @@
 import re
 from database import connect, get_recipe
+from nutrition import LABELS, NUTRIENT_KEYS, effective_nutrition, format_value
 
 _WEIGHT_TO_GRAMS = {
     "mg": 0.001,
@@ -189,9 +190,45 @@ def convert_ingredient_units(ingredients: list[dict], target_system: str) -> lis
 
 # --- 4. NUTRITION VIEWER ---
 def get_nutrition(recipe_id: int) -> dict | None:
-    """Retrieve stored nutrition facts for a recipe from sqlite3."""
+    """Retrieve stored or estimated nutrition facts for a recipe."""
     data = get_recipe(recipe_id)
-    return data["nutrition"] if data else None
+    if not data:
+        return None
+    ingredients = [
+        (ing["quantity"] or 0, ing["unit"] or "", ing["name"])
+        for ing in data["ingredients"]
+    ]
+    values, _ = effective_nutrition(
+        data["nutrition"] or {}, ingredients, data["recipe"]["servings"] or 1
+    )
+    return values
+
+
+def nutrition_report(recipe_id: int) -> dict | None:
+    """Return per-serving nutrition values and identify estimated values."""
+    data = get_recipe(recipe_id)
+    if not data:
+        return None
+    ingredients = [
+        (ing["quantity"] or 0, ing["unit"] or "", ing["name"])
+        for ing in data["ingredients"]
+    ]
+    values, estimated = effective_nutrition(
+        data["nutrition"] or {}, ingredients, data["recipe"]["servings"] or 1
+    )
+    return {"values": values, "estimated": estimated}
+
+
+def format_nutrition(report: dict) -> str:
+    """Format nutrition values and mark estimates."""
+    lines = []
+    for key in NUTRIENT_KEYS:
+        label = LABELS[key][0]
+        suffix = " (estimated)" if key in report["estimated"] else ""
+        lines.append(
+            f"{label}: {format_value(key, report['values'][key])}{suffix}"
+        )
+    return "Per serving:\n" + "\n".join(lines)
 
 
 # --- QUICK STANDALONE TEST ---

@@ -5,14 +5,15 @@ from PySide6.QtCore import Slot
 from PySide6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
     QPushButton, QLineEdit, QTextEdit, QListWidget, QLabel,
-    QInputDialog, QMessageBox
+    QInputDialog, QMessageBox, QDialog, QFormLayout, QDialogButtonBox,
+    QPlainTextEdit, QDoubleSpinBox,
 )
 
 from database import init_db, create_folder, save_recipe, get_recipe
-from recipe_ingestion import run_ingestion
+from recipe_ingestion import normalize_search_text, parse_ingredient, run_ingestion
 from recipe_tools import (
-    search_recipes, scale_recipe, get_nutrition, convert_ingredient_units,
-    detect_unit_system,
+    search_recipes, scale_recipe, convert_ingredient_units, detect_unit_system,
+    format_nutrition, nutrition_report,
 )
 from grocery_map import load_stores, find_nearby_stores, create_grocery_map
 
@@ -23,7 +24,7 @@ QMainWindow, QWidget {
     font-family: Arial, sans-serif;
     font-size: 14px;
 }
-QLineEdit, QTextEdit, QListWidget {
+QLineEdit, QTextEdit, QPlainTextEdit, QListWidget {
     background-color: #383838;
     color: #f3f0ed;
     border: 1px solid #555555;
@@ -54,6 +55,63 @@ QListWidget::item:selected {
     color: #242424;
 }
 """
+
+
+class RecipeDialog(QDialog):
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setWindowTitle("Add a Recipe")
+        self.setMinimumSize(500, 500)
+
+        layout = QFormLayout(self)
+        self.title_input = QLineEdit(self)
+        self.url_input = QLineEdit(self)
+        self.servings_input = QDoubleSpinBox(self)
+        self.servings_input.setRange(0.5, 100.0)
+        self.servings_input.setDecimals(1)
+        self.servings_input.setValue(4.0)
+        self.ingredients_input = QPlainTextEdit(self)
+        self.ingredients_input.setPlaceholderText(
+            "One ingredient per line, for example:\n"
+            "1 ½ cups flour\n1 tsp salt"
+        )
+        self.instructions_input = QPlainTextEdit(self)
+
+        layout.addRow("Title", self.title_input)
+        layout.addRow("Source URL (optional)", self.url_input)
+        layout.addRow("Servings", self.servings_input)
+        layout.addRow("Ingredients", self.ingredients_input)
+        layout.addRow("Instructions", self.instructions_input)
+
+        buttons = QDialogButtonBox(
+            QDialogButtonBox.StandardButton.Save
+            | QDialogButtonBox.StandardButton.Cancel,
+            self,
+        )
+        buttons.accepted.connect(self._accept)
+        buttons.rejected.connect(self.reject)
+        layout.addRow(buttons)
+
+    def _accept(self):
+        if not self.title_input.text().strip():
+            QMessageBox.warning(self, "Missing title", "Enter a recipe title.")
+            return
+        self.accept()
+
+    def values(self) -> dict:
+        ingredient_lines = [
+            line.strip()
+            for line in self.ingredients_input.toPlainText().splitlines()
+            if line.strip()
+        ]
+        return {
+            "title": self.title_input.text().strip(),
+            "source_url": self.url_input.text().strip(),
+            "servings": self.servings_input.value(),
+            "ingredient_lines": ingredient_lines,
+            "ingredients": [parse_ingredient(line) for line in ingredient_lines],
+            "instructions": self.instructions_input.toPlainText().strip(),
+        }
 
 
 class WhiskipediaApp(QMainWindow):
@@ -96,11 +154,13 @@ class WhiskipediaApp(QMainWindow):
         self.search_input = QLineEdit()
         self.search_input.setPlaceholderText("Search recipes (keyword or regex)...")
         self.search_btn = QPushButton("Search")
+        self.add_recipe_btn = QPushButton("Add Recipe")
         self.recipe_list = QListWidget()
 
         left_panel.addWidget(QLabel("Saved Recipes"))
         left_panel.addWidget(self.search_input)
         left_panel.addWidget(self.search_btn)
+        left_panel.addWidget(self.add_recipe_btn)
         left_panel.addWidget(self.recipe_list)
 
         # Right Panel: Action Buttons & Recipe Viewer
@@ -131,6 +191,7 @@ class WhiskipediaApp(QMainWindow):
 
         # --- CONNECT SIGNALS & SLOTS ---
         self.search_btn.clicked.connect(self.on_search)
+        self.add_recipe_btn.clicked.connect(self.on_add_recipe)
         self.recipe_list.currentRowChanged.connect(self.on_select_recipe)
         self.import_btn.clicked.connect(self.on_import_url)
         self.scale_btn.clicked.connect(self.on_scale)
@@ -243,6 +304,36 @@ class WhiskipediaApp(QMainWindow):
             self.on_search()
 
     @Slot()
+    def on_add_recipe(self):
+        dialog = RecipeDialog(self)
+        if dialog.exec() != QDialog.DialogCode.Accepted:
+            return
+
+        recipe = dialog.values()
+        raw_text = "\n".join((
+            recipe["title"],
+            *recipe["ingredient_lines"],
+            recipe["instructions"],
+        ))
+        recipe_id = save_recipe(
+            title=recipe["title"],
+            source_url=recipe["source_url"],
+            servings=recipe["servings"],
+            raw_text=raw_text,
+            cleaned_text=normalize_search_text(raw_text),
+            instructions=recipe["instructions"],
+            ingredients=recipe["ingredients"],
+            folder_id=create_folder("Manual"),
+        )
+
+        self.search_input.clear()
+        self.on_search()
+        for row, saved_recipe in enumerate(self.recipes_cache):
+            if saved_recipe["id"] == recipe_id:
+                self.recipe_list.setCurrentRow(row)
+                break
+
+    @Slot()
     def on_scale(self):
         if not self.current_recipe_id:
             return
@@ -255,12 +346,8 @@ class WhiskipediaApp(QMainWindow):
     def on_nutrition(self):
         if not self.current_recipe_id:
             return
-        nut = get_nutrition(self.current_recipe_id)
-        msg = (
-            f"Calories: {nut['calories']}\nProtein: {nut['protein_g']}g\n"
-            f"Carbs: {nut['carbs_g']}g\nFat: {nut['fat_g']}g"
-            if nut else "No nutrition data stored for this recipe."
-        )
+        report = nutrition_report(self.current_recipe_id)
+        msg = format_nutrition(report) if report else "Recipe was not found."
         QMessageBox.information(self, "Nutrition Facts", msg)
 
     @Slot()

@@ -9,6 +9,59 @@ from database import init_db, create_folder, save_recipe
 nltk.download("stopwords", quiet=True)
 STOP_WORDS = set(stopwords.words("english"))
 STEMMER = PorterStemmer()
+_UNICODE_FRACTIONS = {
+    "¼": 0.25, "½": 0.5, "¾": 0.75, "⅓": 1 / 3, "⅔": 2 / 3,
+    "⅛": 0.125, "⅜": 0.375, "⅝": 0.625, "⅚": 5 / 6,
+}
+_FRACTION_CHARS = "".join(_UNICODE_FRACTIONS)
+_INGREDIENT_QUANTITY = re.compile(
+    rf"^(?P<num>\d+\s*[{_FRACTION_CHARS}]|\d+\s+\d+/\d+|"
+    rf"\d+/\d+|\d+(?:[.,]\d+)?|[{_FRACTION_CHARS}])"
+    rf"(?:\s*[-–—]\s*\d+(?:[.,]\d+)?)?"
+)
+_INGREDIENT_UNITS = {
+    "tbsp": "tbsp", "tablespoon": "tbsp", "tablespoons": "tbsp", "tbs": "tbsp",
+    "tsp": "tsp", "teaspoon": "tsp", "teaspoons": "tsp",
+    "cup": "cup", "cups": "cup", "c": "cup",
+    "g": "g", "gram": "g", "grams": "g",
+    "kg": "kg", "kilogram": "kg", "kilograms": "kg",
+    "mg": "mg", "milligram": "mg", "milligrams": "mg",
+    "ml": "ml", "milliliter": "ml", "milliliters": "ml",
+    "millilitre": "ml", "millilitres": "ml",
+    "l": "l", "liter": "l", "liters": "l", "litre": "l", "litres": "l",
+    "oz": "oz", "ounce": "oz", "ounces": "oz", "lb": "lb", "lbs": "lb",
+    "pound": "lb", "pounds": "lb",
+    "quart": "qt", "quarts": "qt", "qt": "qt",
+    "pint": "pt", "pints": "pt", "gallon": "gal", "gallons": "gal",
+    "clove": "clove", "cloves": "clove", "pinch": "pinch", "dash": "dash",
+    "can": "can", "cans": "can", "package": "pkg", "packages": "pkg",
+    "stick": "stick", "sticks": "stick", "slice": "slice", "slices": "slice",
+    "sprig": "sprig", "sprigs": "sprig", "bunch": "bunch", "head": "head",
+    "stalk": "stalk", "stalks": "stalk", "envelope": "envelope",
+}
+
+
+def _quantity_value(text: str) -> float:
+    mixed_fraction = re.fullmatch(r"(?:(\d+)\s+)?(\d+)/(\d+)", text)
+    if mixed_fraction:
+        denominator = int(mixed_fraction.group(3))
+        whole = float(mixed_fraction.group(1) or 0)
+        return (
+            whole + int(mixed_fraction.group(2)) / denominator
+            if denominator else whole
+        )
+
+    unicode_fraction = re.fullmatch(
+        rf"(?:(\d+)\s*)?([{_FRACTION_CHARS}])", text
+    )
+    if unicode_fraction:
+        whole = float(unicode_fraction.group(1) or 0)
+        return whole + _UNICODE_FRACTIONS[unicode_fraction.group(2)]
+
+    if "/" in text:
+        numerator, denominator = text.split("/", 1)
+        return int(numerator) / int(denominator) if int(denominator) else 0.0
+    return float(text.replace(",", "."))
 
 
 def fetch_recipe_from_url(url: str) -> dict:
@@ -81,14 +134,20 @@ def _extract_servings(yield_text: str) -> float:
 
 def parse_ingredient(line: str) -> tuple:
     """Read an ingredient line as (name, quantity, unit)."""
-    line = clean_raw_text(line)
-    m = re.match(r"^(\d+(?:\.\d+)?)\s*([a-zA-Z]+)?\s+(.*)$", line)
-    if m:
-        qty = float(m.group(1))
-        unit = m.group(2) or ""
-        name = m.group(3).strip()
-        return (name, qty, unit)
-    return (line, 1.0, "")
+    text = clean_raw_text(line).lstrip("•*-· ").strip()
+    quantity_match = _INGREDIENT_QUANTITY.match(text)
+    quantity = 1.0
+    rest = text
+    unit = ""
+    if quantity_match:
+        quantity = _quantity_value(quantity_match.group("num"))
+        rest = text[quantity_match.end():].strip()
+        word, _, tail = rest.partition(" ")
+        unit = _INGREDIENT_UNITS.get(word.lower().rstrip("."), "")
+        if unit:
+            rest = tail.strip()
+    name = re.sub(r"^(?:of\s+|,\s*)", "", rest).strip(" ,;")
+    return (name or text, quantity, unit)
 
 
 def normalize_search_text(text: str) -> str:

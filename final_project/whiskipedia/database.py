@@ -37,9 +37,21 @@ def init_db():
                 calories REAL,
                 protein_g REAL,
                 carbs_g REAL,
-                fat_g REAL
+                fat_g REAL,
+                fiber_g REAL,
+                sugar_g REAL,
+                cholesterol_mg REAL,
+                sodium_mg REAL
             );
         """)
+        columns = {
+            row["name"] for row in conn.execute("PRAGMA table_info(nutrition)")
+        }
+        for column in (
+            "fiber_g", "sugar_g", "cholesterol_mg", "sodium_mg",
+        ):
+            if column not in columns:
+                conn.execute(f"ALTER TABLE nutrition ADD COLUMN {column} REAL")
 
 def create_folder(name):
     with connect() as conn:
@@ -62,9 +74,14 @@ def save_recipe(title, source_url, servings, raw_text, cleaned_text, instruction
 
         if nutrition:
             conn.execute(
-                "INSERT INTO nutrition (recipe_id, calories, protein_g, carbs_g, fat_g) VALUES (?, ?, ?, ?, ?)",
+                """INSERT INTO nutrition (
+                       recipe_id, calories, protein_g, carbs_g, fat_g,
+                       fiber_g, sugar_g, cholesterol_mg, sodium_mg
+                   ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 (rid, nutrition.get("calories"), nutrition.get("protein_g"),
-                 nutrition.get("carbs_g"), nutrition.get("fat_g")),
+                 nutrition.get("carbs_g"), nutrition.get("fat_g"),
+                 nutrition.get("fiber_g"), nutrition.get("sugar_g"),
+                 nutrition.get("cholesterol_mg"), nutrition.get("sodium_mg")),
             )
         return rid
 
@@ -77,7 +94,10 @@ def get_recipe(recipe_id):
             "SELECT name, quantity, unit FROM ingredients WHERE recipe_id = ?", (recipe_id,)
         ).fetchall()
         nutrition = conn.execute(
-            "SELECT calories, protein_g, carbs_g, fat_g FROM nutrition WHERE recipe_id = ?", (recipe_id,)
+            """SELECT calories, protein_g, carbs_g, fat_g, fiber_g, sugar_g,
+                      cholesterol_mg, sodium_mg
+               FROM nutrition WHERE recipe_id = ?""",
+            (recipe_id,),
         ).fetchone()
         return {
             "recipe": dict(recipe),
