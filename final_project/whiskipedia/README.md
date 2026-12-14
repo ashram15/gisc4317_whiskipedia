@@ -35,9 +35,7 @@ python3 -m venv .venv
 
 ## AI fallback key
 
-Create `openai_key.txt` next to `app.py` (or set `OPENAI_API_KEY`). Without a key
-the schema.org import still works; pages without markup report that the AI
-fallback is unavailable.
+Create `openai_key.txt` next to `app.py` and place the OPENAI KEY.
 
 ## Data
 

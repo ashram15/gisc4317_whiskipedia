@@ -73,6 +73,7 @@ class MapDialog(QDialog):
         self.setWindowTitle(f"Grocery map — ZIP {zip_code}")
         self.resize(1000, 720)
 
+        
         layout = QVBoxLayout(self)
         caption = QLabel(
             f"{len(stores)} stores within {radius_m / 1000:g} km of ZIP "
@@ -195,7 +196,21 @@ class WhiskipediaApp(QMainWindow):
 
         central = QWidget()
         self.setCentralWidget(central)
-        main_layout = QHBoxLayout(central)
+        main_layout = QVBoxLayout(central)
+
+        title_layout = QHBoxLayout()
+        title_layout.setSpacing(0)
+        first_title_part = QLabel("WHISK")
+        first_title_part.setStyleSheet("color: #f3f0ed; font-size: 30px; font-weight: bold;")
+        second_title_part = QLabel("IPEDIA")
+        second_title_part.setStyleSheet("color: #e8793f; font-size: 30px; font-weight: bold;")
+        title_layout.addWidget(first_title_part)
+        title_layout.addWidget(second_title_part)
+        title_layout.addStretch()
+
+        brand_title = QWidget()
+        brand_title.setLayout(title_layout)
+        main_layout.addWidget(brand_title)
 
         # --- LEFT PANEL: SEARCH & SAVED RECIPES ---
         left_panel = QVBoxLayout()
@@ -243,8 +258,10 @@ class WhiskipediaApp(QMainWindow):
         right_panel.addLayout(btn_row)
         right_panel.addWidget(self.viewer, 1)
 
-        main_layout.addLayout(left_panel, 1)
-        main_layout.addLayout(right_panel, 2)
+        content_layout = QHBoxLayout()
+        content_layout.addLayout(left_panel, 1)
+        content_layout.addLayout(right_panel, 2)
+        main_layout.addLayout(content_layout, 1)
 
         # --- SIGNALS ---
         self.search_btn.clicked.connect(self.on_search)
