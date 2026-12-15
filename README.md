@@ -1,4 +1,51 @@
-# Whiskipedia
+# Whiskipedia (GISC 4317 final project)
 
-The application source and setup instructions are in [Whiskipedia/](./Whiskipedia/).
-See the [Whiskipedia README](./Whiskipedia/README.md) to install and run it.
+A small PySide6 cookbook app built around the class's GIS + NLP pipeline.
+
+## Features
+
+- **Saved recipes** with regex/keyword search (title, ingredients, instructions).
+- **Manual recipe cards**: *New*, *Edit* and *Delete* (with confirmation) next to the list.
+- **URL import**: schema.org Recipe markup (JSON-LD or microdata) is always tried
+  first; only if the page has no usable markup does the **AI fallback** open the
+  page with OpenAI (`gpt-6-luna`) and extract the recipe. The parsed draft is shown
+  in an editable verification form before saving.
+- **Scale Servings**: rescales ingredient quantities (fraction-aware) from the
+  recipe's base servings to any target.
+- **Convert units**: switch recognized ingredient amounts between metric and
+  imperial units, including while a recipe is scaled.
+- **Nutrition**: shows the eight nutrients per serving. Values come from the
+  recipe's schema.org data when present; anything missing is estimated from the
+  bundled ingredient table and marked *(estimated)*.
+- **Grocery Map**: pick a Dallas-area ZIP code and the map opens in an in-app
+  popup (no browser). The stores are selected with `pyproj` (EPSG:3857) and a
+  `shapely` buffer — starting at 5 km and widening (up to 20 km) until at least
+  five stores are found — then drawn on an interactive OpenStreetMap built with
+  Qt tiles. Drag to pan, scroll to zoom, and click a pin to see the store's
+  name, address and distance. `grocery_map.create_grocery_map` still offers an
+  optional folium/Leaflet HTML export.
+
+## Run
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python app.py
+```
+
+## AI fallback key
+
+Create `openai_key.txt` next to `app.py` and place the OPENAI KEY.
+
+## Data
+
+Store and ZIP data are bundled in `data/` and derive from OpenStreetMap
+
+## Resources
+### OpenStreetMap contributors, ODbL
+- For the grocery store locator feature in the application
+### Schema.org Recipe Markup 
+- When analyzing and extracting information from imported URLs, recipe markup is extracted using schema.org markup and regex processing. 
+- Nutrition values also come from schema.org data if present. 
+### Open AI Fallback
+- In the case recipe markup or regex cannot process or extract information from the URL, an AI fallback opens the URL and extracts the information. 
