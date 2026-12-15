@@ -1,0 +1,22 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local database, secrets, and generated files
+recipes.db
+recipes.db-*
+openai_key.txt
+.env
+.preview/
+Whiskipedia.lnk
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

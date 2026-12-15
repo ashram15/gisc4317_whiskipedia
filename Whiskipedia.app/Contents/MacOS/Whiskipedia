@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Resolve the project directory three levels above Contents MacOS
+APP_DIR="$(cd "$(dirname "$0")/../../.." && pwd)"
+cd "$APP_DIR"
+
+# Prompt with a native macOS alert if setup has not been run yet
+if [ ! -x "$APP_DIR/.venv/bin/python" ]; then
+  if command -v osascript >/dev/null 2>&1; then
+    osascript -e 'display dialog "No .venv found. Open Terminal in the Whiskipedia folder and run ./setup.sh first." buttons {"OK"} default button "OK" with title "Whiskipedia"' >/dev/null 2>&1 || true
+  else
+    echo "No .venv found - run ./setup.sh first." >&2
+  fi
+  exit 1
+fi
+
+# Launch Whiskipedia inside the virtual environment
+exec "$APP_DIR/.venv/bin/python" "$APP_DIR/main.py" "$@"
