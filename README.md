@@ -1,8 +1,3 @@
-# Whiskipedia
-
-The application source and setup instructions are in [Whiskipedia/](./Whiskipedia/).
-Download the source code from the ./Whiskipedia folder in this repository
-
 # Whiskipedia (GISC 4317 final project)
 
 A small PySide6 cookbook app built around the class's GIS + NLP pipeline.
@@ -40,9 +35,17 @@ python3 -m venv .venv
 
 ## AI fallback key
 
-Create `openai_key.txt` next to `app.py` and place your OPENAI KEY.
+Create `openai_key.txt` next to `app.py` and place the OPENAI KEY.
 
 ## Data
 
 Store and ZIP data are bundled in `data/` and derive from OpenStreetMap
-(© OpenStreetMap contributors, ODbL).
+
+## Resources
+### OpenStreetMap contributors, ODbL
+- For the grocery store locator feature in the application
+### Schema.org Recipe Markup 
+- When analyzing and extracting information from imported URLs, recipe markup is extracted using schema.org markup and regex processing. 
+- Nutrition values also come from schema.org data if present. 
+### Open AI Fallback
+- In the case recipe markup or regex cannot process or extract information from the URL, an AI fallback opens the URL and extracts the information. 
