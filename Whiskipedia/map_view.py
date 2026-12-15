@@ -1,6 +1,6 @@
 """Native slippy map widget: online OpenStreetMap tiles drawn with QPainter.
 
-No QtWebEngine and no OpenGL needed, so the grocery map works in any Qt
+The grocery map works in any Qt
 session. Pins open a popup with the store name, address and distance.
 """
 
