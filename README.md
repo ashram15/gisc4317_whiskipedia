@@ -27,6 +27,13 @@ A small PySide6 cookbook app built around the class's GIS + NLP pipeline.
 
 ## Run
 
+### Clone the Repository 
+```bash
+git clone git@github.com:ashram15/gisc4317_whiskipedia.git
+cd gisc4317_whiskipedia
+```
+
+### Install Requirements in python virtual environment 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
