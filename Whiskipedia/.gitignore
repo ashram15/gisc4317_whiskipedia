@@ -4,8 +4,7 @@ __pycache__/
 .venv/
 venv/
 .vscode
-*.db
-*.sqlite
-*.sqlite3
+# *.sqlite
+# *.sqlite3
 *.log
 .DS_Store
