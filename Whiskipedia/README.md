@@ -2,6 +2,29 @@
 
 A small PySide6 cookbook app built around the class's GIS + NLP pipeline.
 
+## Purpose
+
+Whiskipedia helps users collect, organize, and use recipes in one desktop application.
+Users can create and edit recipe cards, import recipes from web pages, scale
+ingredient quantities, convert units, estimate or display nutrition information,
+and find nearby grocery stores in the Dallas area.
+
+The primary potential users are home cooks and students who want a simple recipe
+workspace to save and scale recipes. 
+
+## Programming and Execution Environment
+
+- **Programming language:** Python 3
+- **Graphical interface:** PySide6 (Qt)
+- **Data storage:** A local SQLite database (`whiskipedia.db`)
+- **Recipe processing:** Regular expressions and NLTK-based text processing (from NLTK - natural language toolkit libary)
+- **Geospatial libraries:** GeoPandas, PyProj, Shapely, and Folium
+- **Map features:** Interactive Qt tiles for the in-app map, plus optional
+  Folium/Leaflet HTML export
+- **Optional external service:** OpenAI for fallback recipe extraction when a
+  web page does not provide usable schema.org recipe markup
+- **Supported platform:** A desktop environment that can run Python and PySide6
+
 ## Features
 
 - **Saved recipes** with regex/keyword search (title, ingredients, instructions).
