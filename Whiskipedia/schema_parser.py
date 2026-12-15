@@ -205,6 +205,7 @@ _UNIT_ALIASES = {
     "ml": "ml", "l": "l", "liter": "l", "litre": "l", "liters": "l",
     "oz": "oz", "ounce": "oz", "ounces": "oz",
     "lb": "lb", "lbs": "lb", "pound": "lb", "pounds": "lb",
+    "fl oz": "fl oz", "fluid ounce": "fl oz", "fluid ounces": "fl oz",
     "quart": "qt", "quarts": "qt", "qt": "qt",
     "pint": "pt", "pints": "pt", "gallon": "gal", "gallons": "gal",
     "clove": "clove", "cloves": "clove", "pinch": "pinch", "dash": "dash",
@@ -254,11 +255,20 @@ def split_ingredient(line: str) -> tuple[float | None, str, str]:
         qty = _to_float(m.group("num"), m.group("frac"))
         rest = text[m.end():].strip()
     unit = ""
-    word, _, tail = rest.partition(" ")
-    alias = _UNIT_ALIASES.get(word.lower().rstrip("."))
-    if qty is not None and alias:
-        unit = alias
-        rest = tail.strip()
+    words = rest.split()
+    if qty is not None and words:
+        alias = None
+        unit_word_count = 1
+        if len(words) >= 2:
+            two_word_unit = " ".join(words[:2]).lower().replace(".", "")
+            alias = _UNIT_ALIASES.get(two_word_unit)
+            if alias:
+                unit_word_count = 2
+        if not alias:
+            alias = _UNIT_ALIASES.get(words[0].lower().rstrip("."))
+        if alias:
+            unit = alias
+            rest = " ".join(words[unit_word_count:])
     rest = re.sub(r"^(?:of\s+|,\s*)", "", rest).strip(" ,;")
     if not rest and qty is None:
         return (None, "", text)

@@ -1,11 +1,12 @@
 import sys
+import threading
 
-from PySide6.QtCore import Slot
+from PySide6.QtCore import QObject, Signal, Slot
 from PySide6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
     QPushButton, QLineEdit, QTextEdit, QListWidget, QLabel,
     QInputDialog, QMessageBox, QDialog, QFormLayout, QDialogButtonBox,
-    QPlainTextEdit, QDoubleSpinBox,
+    QPlainTextEdit, QDoubleSpinBox, QMenu, QFileDialog,
 )
 
 from database import (create_folder, delete_recipe, get_recipe, init_db,
@@ -13,14 +14,55 @@ from database import (create_folder, delete_recipe, get_recipe, init_db,
 from grocery_map import find_nearby_stores, load_stores
 from location import DEFAULT_ZIP, zip_location
 from map_view import StoreRasterMap
-from recipe_ingestion import parse_ingredient, preprocess_nlp, run_ingestion
-from recipe_tools import (fmt_qty, format_nutrition, nutrition_report,
-                          scale_recipe, search_recipes)
+from recipe_ingestion import (import_pasted_text, import_saved_page,
+                              parse_ingredient, preprocess_nlp, run_ingestion)
+from recipe_tools import (convert_ingredient_units, detect_unit_system, fmt_qty,
+                          format_nutrition, nutrition_report, scale_recipe,
+                          search_recipes)
 
 RADIUS_M = 5000
 RADIUS_STEP_M = 5000
 MAX_RADIUS_M = 20000
 MIN_STORES = 5
+
+APP_STYLE = """
+QMainWindow, QWidget {
+    background-color: #242424;
+    color: #f3f0ed;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+QLineEdit, QTextEdit, QPlainTextEdit, QListWidget {
+    background-color: #383838;
+    color: #f3f0ed;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    padding: 8px;
+    selection-background-color: #e8793f;
+}
+QPushButton {
+    background-color: #e8793f;
+    color: #242424;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 12px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #f18b50;
+}
+QPushButton:disabled {
+    background-color: #555555;
+    color: #aaaaaa;
+}
+QListWidget::item {
+    padding: 7px;
+}
+QListWidget::item:selected {
+    background-color: #e8793f;
+    color: #242424;
+}
+"""
 
 
 class MapDialog(QDialog):
@@ -31,6 +73,7 @@ class MapDialog(QDialog):
         self.setWindowTitle(f"Grocery map — ZIP {zip_code}")
         self.resize(1000, 720)
 
+        
         layout = QVBoxLayout(self)
         caption = QLabel(
             f"{len(stores)} stores within {radius_m / 1000:g} km of ZIP "
@@ -49,6 +92,11 @@ class MapDialog(QDialog):
         close_btn.clicked.connect(self.accept)
         footer.addWidget(close_btn)
         layout.addLayout(footer)
+
+
+class _ImportBridge(QObject):
+    """Carries an import result from the worker thread back to the GUI."""
+    done = Signal(object, str)          # (draft or None, error message)
 
 
 def _line_for(ingredient: dict) -> str:
@@ -141,10 +189,28 @@ class WhiskipediaApp(QMainWindow):
         self.resize(900, 560)
         self.current_recipe_id = None
         self.recipes_cache = []
+        self.scaled_ingredients = None
+        self.scaled_servings = None
+        self.detected_unit_system = None
+        self.unit_system = None
 
         central = QWidget()
         self.setCentralWidget(central)
-        main_layout = QHBoxLayout(central)
+        main_layout = QVBoxLayout(central)
+
+        title_layout = QHBoxLayout()
+        title_layout.setSpacing(0)
+        first_title_part = QLabel("WHISK")
+        first_title_part.setStyleSheet("color: #f3f0ed; font-size: 30px; font-weight: bold;")
+        second_title_part = QLabel("IPEDIA")
+        second_title_part.setStyleSheet("color: #e8793f; font-size: 30px; font-weight: bold;")
+        title_layout.addWidget(first_title_part)
+        title_layout.addWidget(second_title_part)
+        title_layout.addStretch()
+
+        brand_title = QWidget()
+        brand_title.setLayout(title_layout)
+        main_layout.addWidget(brand_title)
 
         # --- LEFT PANEL: SEARCH & SAVED RECIPES ---
         left_panel = QVBoxLayout()
@@ -169,11 +235,20 @@ class WhiskipediaApp(QMainWindow):
         # --- RIGHT PANEL: ACTIONS & VIEWER ---
         right_panel = QVBoxLayout()
         btn_row = QHBoxLayout()
-        self.import_btn = QPushButton("Import URL")
+        self.import_btn = QPushButton("Import")
+        import_menu = QMenu(self.import_btn)
+        import_menu.addAction("From URL…", self.on_import_url)
+        import_menu.addAction("From saved web page…", self.on_import_file)
+        import_menu.addAction("Paste recipe text…", self.on_import_text)
+        self.import_btn.setMenu(import_menu)
+        self._import_bridge = _ImportBridge(self)
+        self._import_bridge.done.connect(self._on_import_done)
         self.scale_btn = QPushButton("Scale Servings")
+        self.units_btn = QPushButton("Convert to Imperial")
+        self.units_btn.setEnabled(False)
         self.nutrition_btn = QPushButton("Nutrition")
         self.map_btn = QPushButton("Grocery Map")
-        for button in (self.import_btn, self.scale_btn,
+        for button in (self.import_btn, self.scale_btn, self.units_btn,
                        self.nutrition_btn, self.map_btn):
             btn_row.addWidget(button)
 
@@ -183,8 +258,10 @@ class WhiskipediaApp(QMainWindow):
         right_panel.addLayout(btn_row)
         right_panel.addWidget(self.viewer, 1)
 
-        main_layout.addLayout(left_panel, 1)
-        main_layout.addLayout(right_panel, 2)
+        content_layout = QHBoxLayout()
+        content_layout.addLayout(left_panel, 1)
+        content_layout.addLayout(right_panel, 2)
+        main_layout.addLayout(content_layout, 1)
 
         # --- SIGNALS ---
         self.search_btn.clicked.connect(self.on_search)
@@ -193,8 +270,8 @@ class WhiskipediaApp(QMainWindow):
         self.new_btn.clicked.connect(self.on_new_recipe)
         self.edit_btn.clicked.connect(self.on_edit_recipe)
         self.delete_btn.clicked.connect(self.on_delete_recipe)
-        self.import_btn.clicked.connect(self.on_import_url)
         self.scale_btn.clicked.connect(self.on_scale)
+        self.units_btn.clicked.connect(self.on_toggle_units)
         self.nutrition_btn.clicked.connect(self.on_nutrition)
         self.map_btn.clicked.connect(self.on_open_map)
 
@@ -226,6 +303,11 @@ class WhiskipediaApp(QMainWindow):
             self.recipe_list.setCurrentRow(0)
         else:
             self.current_recipe_id = None
+            self.scaled_ingredients = None
+            self.scaled_servings = None
+            self.detected_unit_system = None
+            self.unit_system = None
+            self.units_btn.setEnabled(False)
             self.viewer.clear()
 
     @Slot()
@@ -235,8 +317,23 @@ class WhiskipediaApp(QMainWindow):
     @Slot(int)
     def on_select_recipe(self, row):
         if row < 0 or row >= len(self.recipes_cache):
+            self.current_recipe_id = None
+            self.scaled_ingredients = None
+            self.scaled_servings = None
+            self.detected_unit_system = None
+            self.unit_system = None
+            self.units_btn.setEnabled(False)
             return
         self.current_recipe_id = self.recipes_cache[row]["id"]
+        self.scaled_ingredients = None
+        self.scaled_servings = None
+        self.unit_system = None
+        data = get_recipe(self.current_recipe_id)
+        self.detected_unit_system = (
+            detect_unit_system(data["ingredients"]) if data else None
+        )
+        self.units_btn.setEnabled(self.detected_unit_system is not None)
+        self.update_units_button()
         self.display_recipe(self.current_recipe_id)
 
     def display_recipe(self, recipe_id, scaled=None, target_servings=None):
@@ -244,12 +341,15 @@ class WhiskipediaApp(QMainWindow):
         if not data:
             return
         recipe = data["recipe"]
+        ingredients = scaled if scaled is not None else data["ingredients"]
+        if self.unit_system:
+            ingredients = convert_ingredient_units(ingredients, self.unit_system)
         if scaled is None:
-            ingredient_lines = [_line_for(ing) for ing in data["ingredients"]]
+            ingredient_lines = [_line_for(ing) for ing in ingredients]
             servings = recipe["servings"]
             note = ""
         else:
-            ingredient_lines = [item["display"] for item in scaled]
+            ingredient_lines = [_line_for(item) for item in ingredients]
             servings = target_servings
             note = f" (scaled from {float(recipe['servings']):g})"
 
@@ -260,6 +360,26 @@ class WhiskipediaApp(QMainWindow):
             f"INGREDIENTS:\n{body}\n\n"
             f"INSTRUCTIONS:\n{recipe['instructions'] or '(no instructions)'}"
         )
+
+    @Slot()
+    def on_toggle_units(self):
+        if not self.current_recipe_id or not self.detected_unit_system:
+            return
+        current_system = self.unit_system or self.detected_unit_system
+        if current_system == "mixed":
+            current_system = "metric"
+        self.unit_system = "metric" if current_system == "imperial" else "imperial"
+        self.update_units_button()
+        self.display_recipe(
+            self.current_recipe_id, self.scaled_ingredients, self.scaled_servings
+        )
+
+    def update_units_button(self):
+        current_system = self.unit_system or self.detected_unit_system
+        if current_system == "mixed":
+            current_system = "metric"
+        next_system = "metric" if current_system == "imperial" else "imperial"
+        self.units_btn.setText(f"Convert to {next_system.title()}")
 
     # --- manual add / edit / delete -------------------------------------
     def _store_values(self, values, folder_id, nutrition=None, recipe_id=None):
@@ -323,16 +443,51 @@ class WhiskipediaApp(QMainWindow):
         self.current_recipe_id = None
         self.refresh_recipes()
 
-    # --- URL import: schema.org first, AI fallback second ----------------
+    # --- import: schema.org first, AI fallback second -------------------
     @Slot()
     def on_import_url(self):
         url, ok = QInputDialog.getText(self, "Import Recipe", "Enter recipe URL:")
         if not ok or not url.strip():
             return
-        try:
-            draft = run_ingestion(url.strip(), is_url=True)
-        except Exception as exc:                      # noqa: BLE001 — show the reason
-            QMessageBox.warning(self, "Import failed", str(exc))
+        self._run_import(run_ingestion, url.strip(), True)
+
+    @Slot()
+    def on_import_file(self):
+        path, _ = QFileDialog.getOpenFileName(
+            self, "Import saved web page", "",
+            "Web pages (*.html *.htm);;All files (*)")
+        if path:
+            self._run_import(import_saved_page, path)
+
+    @Slot()
+    def on_import_text(self):
+        text, ok = QInputDialog.getMultiLineText(
+            self, "Paste recipe text",
+            "Paste the recipe (ingredients and steps) from any page or app:")
+        if ok and text.strip():
+            self._run_import(import_pasted_text, text)
+
+    def _run_import(self, func, *args):
+        """Run an import off the GUI thread so the window doesn't freeze."""
+        self.import_btn.setEnabled(False)
+        self.statusBar().showMessage(
+            "Importing… this can take a minute if the AI fallback runs.")
+
+        def work():
+            try:
+                self._import_bridge.done.emit(func(*args), "")
+            except Exception as exc:                  # noqa: BLE001 — show the reason
+                self._import_bridge.done.emit(None, str(exc) or exc.__class__.__name__)
+
+        # daemon=True so closing the window never waits on a slow request
+        threading.Thread(target=work, daemon=True).start()
+
+    @Slot(object, str)
+    def _on_import_done(self, draft, error):
+        self.import_btn.setEnabled(True)
+        self.statusBar().clearMessage()
+        if error:
+            QMessageBox.warning(self, "Import failed", error)
             return
 
         dialog = RecipeDialog(
@@ -362,8 +517,11 @@ class WhiskipediaApp(QMainWindow):
             base, 0.5, 100.0, 1)
         if not ok:
             return
-        scaled = scale_recipe(self.current_recipe_id, target)
-        self.display_recipe(self.current_recipe_id, scaled, target)
+        self.scaled_ingredients = scale_recipe(self.current_recipe_id, target)
+        self.scaled_servings = target
+        self.display_recipe(
+            self.current_recipe_id, self.scaled_ingredients, self.scaled_servings
+        )
 
     # --- nutrition (stored facts, estimated where missing) --------------
     @Slot()
@@ -417,6 +575,7 @@ class WhiskipediaApp(QMainWindow):
 if __name__ == "__main__":
     init_db()
     app = QApplication(sys.argv)
+    app.setStyleSheet(APP_STYLE) # sets color scheme and style 
     window = WhiskipediaApp()
     window.show()
     sys.exit(app.exec())

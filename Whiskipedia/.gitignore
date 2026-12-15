@@ -1,0 +1,11 @@
+openai_key.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.DS_Store

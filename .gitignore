@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.venv/
+venv/
+openai_key.txt
+*.db
+*.sqlite
+*.sqlite3
+*.log

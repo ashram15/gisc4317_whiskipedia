@@ -12,6 +12,8 @@ A small PySide6 cookbook app built around the class's GIS + NLP pipeline.
   in an editable verification form before saving.
 - **Scale Servings**: rescales ingredient quantities (fraction-aware) from the
   recipe's base servings to any target.
+- **Convert units**: switch recognized ingredient amounts between metric and
+  imperial units, including while a recipe is scaled.
 - **Nutrition**: shows the eight nutrients per serving. Values come from the
   recipe's schema.org data when present; anything missing is estimated from the
   bundled ingredient table and marked *(estimated)*.
@@ -33,9 +35,7 @@ python3 -m venv .venv
 
 ## AI fallback key
 
-Create `openai_key.txt` next to `app.py` (or set `OPENAI_API_KEY`). Without a key
-the schema.org import still works; pages without markup report that the AI
-fallback is unavailable.
+Create `openai_key.txt` next to `app.py` and place the OPENAI KEY.
 
 ## Data
 

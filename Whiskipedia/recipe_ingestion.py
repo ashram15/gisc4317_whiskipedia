@@ -1,11 +1,12 @@
 import re
+from pathlib import Path
 
 import nltk
 from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer
 
 from ai_parser import AIError, ai_parse_recipe, load_api_key
-from schema_parser import SchemaParseError, parse_url, split_ingredient
+from schema_parser import SchemaParseError, parse_html, parse_url, split_ingredient
 
 nltk.download("stopwords", quiet=True)
 STOP_WORDS = set(stopwords.words("english"))
@@ -67,6 +68,17 @@ def _draft_from_ai(parsed: dict) -> dict:
     }
 
 
+def _finalize_draft(draft: dict) -> dict:
+    raw_combined = " ".join((
+        draft["title"],
+        " ".join(ingredient[0] for ingredient in draft["ingredients"]),
+        draft["instructions"],
+    ))
+    draft["raw_text"] = raw_combined
+    draft["cleaned_text"] = preprocess_nlp(raw_combined)
+    return draft
+
+
 def fetch_recipe_from_url(url: str) -> dict:
     """Try schema.org markup first; only if that fails, use the AI fallback."""
     try:
@@ -85,6 +97,72 @@ def fetch_recipe_from_url(url: str) -> dict:
             ) from ai_error
 
 
+def import_saved_page(path: str) -> dict:
+    """Parse schema.org recipe markup from a locally saved HTML page."""
+    html = Path(path).read_text(encoding="utf-8", errors="replace")
+    parsed = parse_html(html)
+    draft = _draft_from_schema(parsed)
+    draft["markup"] = f"saved page ({parsed['markup_type']})"
+    return _finalize_draft(draft)
+
+
+def import_pasted_text(text: str) -> dict:
+    """Turn a pasted, optionally sectioned recipe into an editable draft."""
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    if not lines:
+        raise ValueError("Paste a recipe title, ingredients, or instructions.")
+
+    def heading(line: str, names: tuple[str, ...]) -> bool:
+        normalized = line.lstrip("# ").strip().rstrip(":").strip().lower()
+        return normalized in names
+
+    title = "Imported recipe"
+    if not heading(lines[0], ("ingredients", "ingredient", "instructions",
+                              "instruction", "directions", "direction",
+                              "method", "steps")):
+        title = lines.pop(0).lstrip("# ").strip() or title
+
+    ingredients = []
+    instruction_lines = []
+    section = None
+    auto_ingredients = True
+    for line in lines:
+        if heading(line, ("ingredients", "ingredient")):
+            section = "ingredients"
+            continue
+        if heading(line, ("instructions", "instruction", "directions",
+                          "direction", "method", "steps")):
+            section = "instructions"
+            auto_ingredients = False
+            continue
+        if section == "instructions":
+            instruction_lines.append(line)
+            continue
+
+        quantity, unit, name = split_ingredient(line)
+        numbered_step = re.match(r"^\d+[.)]\s+", line) is not None
+        if section == "ingredients" or (
+            section is None and auto_ingredients and quantity is not None
+            and not numbered_step
+        ):
+            ingredients.append((name, quantity if quantity is not None else 1.0, unit))
+        else:
+            if section is None:
+                auto_ingredients = False
+            instruction_lines.append(line)
+
+    draft = {
+        "title": title,
+        "source_url": "",
+        "servings": 1.0,
+        "ingredients": ingredients,
+        "instructions": _numbered(instruction_lines),
+        "nutrition": {},
+        "markup": "pasted text",
+    }
+    return _finalize_draft(draft)
+
+
 def run_ingestion(source: str, is_url: bool = True) -> dict:
     """Run acquisition + parsing and return a draft for the GUI to verify."""
     if is_url:
@@ -100,14 +178,7 @@ def run_ingestion(source: str, is_url: bool = True) -> dict:
             "markup": "manual entry",
         }
 
-    raw_combined = " ".join((
-        draft["title"],
-        " ".join(ing[0] for ing in draft["ingredients"]),
-        draft["instructions"],
-    ))
-    draft["raw_text"] = raw_combined
-    draft["cleaned_text"] = preprocess_nlp(raw_combined)
-    return draft
+    return _finalize_draft(draft)
 
 
 if __name__ == "__main__":
