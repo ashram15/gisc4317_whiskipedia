@@ -27,22 +27,27 @@ A small PySide6 cookbook app built around the class's GIS + NLP pipeline.
 
 ## Run
 
-### Clone the Repository 
+### Clone the Repository
 ```bash
-git clone git@github.com:ashram15/gisc4317_whiskipedia.git
-cd gisc4317_whiskipedia
+git clone https://github.com/ashram15/gisc4317_whiskipedia.git
+cd gisc4317_whiskipedia/Whiskipedia
 ```
 
-### Install Requirements in python virtual environment 
+### Install Requirements and Run
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python app.py
 ```
 
 ## AI fallback key
+The app runs fully without an API key. URL import first reads the page's schema.org recipe markup, which works for most recipe sites. The OpenAI key is only used as a fallback for pages with no usable recipe markup, including some video recipe pages like YouTube.
+Without a key, those pages show an "Import failed" message, and you can add/enter the recipe manually or paste its text instead.
 
-Create `openai_key.txt` next to `app.py` and place the OPENAI KEY.
+To enable the AI fallback:
+1. Create a text file named `openai_key.txt`.
+2. Place the text file next to `app.py` in the same folder.
+3. Paste your OpenAI API key into the text file (alternatively, set the `OPENAI_API_KEY` environment variable).
 
 ## Data
 

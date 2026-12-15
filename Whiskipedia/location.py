@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ZIPS_CSV = HERE / "data" / "dallas_zips.csv"
-DEFAULT_HOME = (32.7767, -96.7970)          # downtown Dallas (lat, lng)
+DEFAULT_HOME = (32.7767, -96.7970)      # downtown Dallas (lat, lng)
 DEFAULT_ZIP = "75201"
 
 
